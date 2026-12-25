@@ -1,0 +1,454 @@
+@ROM
+1.1|δουλος|A slave of Christ Jesus
+=servant~Softer, and traditional.
+=slave~The usual meaning. In a city with a huge number of slaves, everybody would have heard it.
+l:The opening greeting is one sentence that runs to verse 7. The main thread is 'Paul... to all in Rome'. Everything between hangs off it.
+p:He introduces himself to people he has never met with the lowest title available, and then the highest: 'apostle'.
+1.4|οριζω|Declared, or appointed, Son of God?
+=declared to be the Son of God in power~He was shown to be what he already was.
+=appointed Son of God in power~The verb normally means to appoint or fix. It gives us 'horizon'.
+q:Many think that 1:3-4 is an early creed, older than Paul, which he quotes to show that he shares the Romans' faith. Read by itself, 'appointed' could suggest that Jesus became Son at the resurrection. Paul adds 'Son' before the quotation starts (1:3) and 'in power' may be his own touch.
+1.5|υπακοη|The obedience of faith
+=the obedience that comes from faith~Faith first, and then a way of life.
+=the obedience that is faith~Trust is itself the response asked for.
+l:Another genitive with nothing to settle it. The phrase comes back at 16:26, so it frames the whole letter.
+1.14|βαρβαρος|Greeks and barbarians
+=barbarians~The Greek word for anyone whose speech sounded like 'bar-bar'.
+=non-Greeks~The plain sense.
+p:He says that he owes them something. Not 'I have something for you' but 'I'm in your debt'.
+1.16|επαισχυνομαι|Not ashamed
+=I am not ashamed of the gospel~The oldest text stops at 'gospel'; the KJV adds 'of Christ'.
+p:Nobody says 'I'm not ashamed' unless shame is expected. A crucified man was an embarrassing thing to announce in the capital.
+1.18|κατεχω|Holding the truth down
+=suppress the truth~Holding it down, like something that wants to rise.
+=hold the truth~The KJV, which could sound as if they had it.
+l:κατά + ἔχω. The same verb means 'hold on to' in 1 Corinthians 11:2 and 'restrain' in 2 Thessalonians 2:7.
+1.18|οργη|The wrath of God
+=wrath~Traditional.
+=anger~Plainer.
+p:Three times the text says how the anger works: 'God gave them over' (1:24, 26, 28). It looks less like lightning than like being allowed to have what you've chosen.
+q:Is this a feeling in God, or the way that a moral world works? Scholars have argued for both. Paul nearly always writes just 'the wrath', without 'of God', as if it were almost a process.
+1.20|αιδιος|What can be seen in creation
+=eternal power~ἀΐδιος, a rarer word than the usual αἰώνιος.
+q:Paul thinks that something about God can be known by looking at the world. He doesn't say that it's enough to save, or that it proves God to someone who doubts. People have made the verse carry both.
+1.25|μεταλλασσω|Exchanged the truth for a lie
+=exchanged~Traded one thing for another.
+l:The same root three times: 1:23 (ἀλλάσσω), 1:25 and 1:26. The whole paragraph is built on bad swaps.
+
+2.1|αναπολογητος|You have no excuse
+=no excuse~Literally 'without a defence', the same word as in 1:20.
+l:'You' becomes singular here. Paul turns to argue with one imaginary listener. Ancient teachers did this in class, and it's called diatribe.
+p:The trap closes. Whoever was nodding along to chapter 1 is now the subject.
+2.4|χρηστοτης|Kindness that leads
+=kindness~The usual word.
+=goodness~The KJV.
+l:'Leads' is a present tense that may mean 'is trying to lead'.
+p:People are turned round by kindness more than by threats. He puts it as a question, 'don't you realise?'
+2.6|αποδιδωμι|Repay each according to works
+=will repay~A quotation from Psalm 62:12 and Proverbs 24:12.
+q:How does this fit with 'apart from works' in 3:28? Some say it's a case that nobody meets. Others say he means it, and that faith shows itself in what people do. It's one of the real tensions in the letter, and honest readers leave it standing for a while.
+2.11|προσωπολημψια|No favourites
+=partiality~Smooth.
+=face-taking~What it literally says: receiving someone by the look of their face. A Hebrew idiom, made into a Greek word.
+p:If you want one verse for how to treat people at the door, take this one.
+2.15|συνειδησις|Conscience
+=conscience~Knowing with yourself.
+l:σύν + οἶδα, 'know together with', and Latin con-scientia is built in the same way. Hebrew had no single word for it.
+q:So people outside the Bible can know right from wrong, and Paul says it without embarrassment.
+2.24|βλασφημεω|Because of you
+=God's name is blasphemed among the Gentiles because of you~From Isaiah 52:5.
+p:Written about religious people. Many who have walked away from church would say that this verse knows them.
+2.29|κρυπτος|A Jew inwardly
+=who is one inwardly~Literally 'the hidden Jew'.
+l:There's a pun that works only in Hebrew: 'Jew' comes from Judah, 'praise', and the verse ends 'his praise is from God'.
+q:Some have used this to say that Jewish identity no longer counts. The very next question, in 3:1-2, is 'then what advantage has the Jew?' and the answer is 'much in every way'.
+
+3.2|λογιον|Entrusted with the oracles
+=the oracles of God~Traditional.
+=the very words of God~The sense.
+3.4|γινομαι|By no means!
+=by no means!~Strong and plain.
+=God forbid!~Tyndale and the KJV. The word 'God' isn't in the Greek.
+=may it never be!~Literal.
+l:μὴ γένοιτο is a rare optative, a wish. Paul uses it ten times in Romans to knock down a wrong conclusion.
+3.9|προεχω|Are we better off?
+=are we any better off?~The usual guess.
+=are we worse off?~If the verb is passive.
+=are we making excuses?~If it's middle in its normal sense.
+q:The form is found nowhere else in the New Testament, and the meaning really is unclear. Translations say opposite things here.
+3.20|επιγνωσις|What the law can do
+=through the law comes knowledge of sin~It can show the problem.
+p:A mirror can show you that your face is dirty. It's no good for washing it.
+3.23|υστερεω|Fall short of the glory
+=fall short~A present tense: they keep falling short.
+=lack~The same verb in Mark 10:21.
+p:Glory here may be what people were made with and lost. So the verse isn't saying 'you are rubbish'. It says 'you were made for more'.
+3.24|απολυτρωσις|Redemption
+=redemption~Buying back or setting free, used of slaves and prisoners.
+l:δωρεάν, 'as a gift', also means 'for no reason' (John 15:25).
+3.25|παρεσις|Passed over, or forgave?
+=passed over former sins~Let them go for the time being.
+=for the remission of sins~The KJV, as if it were the more common word ἄφεσις.
+l:A legal word, found only here in the New Testament.
+3.28|πιστις|By faith... alone?
+=justified by faith apart from works of the law~What the Greek says.
+=by faith alone~Luther's German, in 1522.
+q:Luther knew that 'alone' isn't in the Greek and defended it in an open letter in 1530, saying that good German needed the word. His critics called it theology dressed as grammar. The one place where the Bible has the phrase 'by faith alone' is James 2:24, with 'not' in front of it.
+3.31|καταργεω|Do we cancel the law?
+=overthrow, nullify~To put something out of work.
+l:κατά + ἀργός (idle). Paul loves this verb. Most of its uses in the New Testament are his.
+p:'On the contrary, we uphold the law.' He says it in a sentence and then spends chapters explaining it.
+
+4.1|προπατωρ|Abraham, our forefather
+=what did Abraham gain?~One way to read a tangled sentence.
+=have we found Abraham to be our forefather only by the flesh?~Another.
+l:Manuscripts differ on where 'found' goes, and one important early copy leaves the word out.
+4.5|ασεβης|Who justifies the ungodly
+=justifies the ungodly~Meant to shock.
+q:In the Hebrew of Exodus 23:7 God says 'I will not justify the wicked', and the Greek version forbids judges to do it, in nearly the same words. Paul must have known. He is saying something outrageous on purpose.
+4.7|μακαριος|Blessed are the forgiven
+=blessed~Psalm 32, with David as a second witness.
+p:Two examples: Abraham before he'd done much, and David after he'd done something terrible.
+4.11|σημειον|A sign and a seal
+=a seal~Proof that something is genuine.
+p:The order in Genesis is his whole argument. Abraham was counted righteous in chapter 15, and circumcised in chapter 17. The ritual came later.
+4.17|ειμι|Calls things that are not
+=calls into existence the things that do not exist~Creation.
+=calls things that are not as though they were~Speaks of them as already real.
+4.18|ελπις|Hope against hope
+=against hope, in hope he believed~Beyond what could be hoped, but still hoping.
+p:The English saying comes from the KJV's 'who against hope believed in hope'. It's for people who can count, and hope anyway.
+4.19|κατανοεω|Did he consider his age, or not?
+=he considered his own body, as good as dead~The oldest manuscripts.
+=he considered not his own body~The KJV and later copies, which add 'not'.
+p:They say opposite things and praise the same faith. The older reading is the braver one: he looked straight at the facts and wasn't crushed by them.
+q:A single small word, οὐ, added or lost. Look at it with 'later words' switched on.
+
+5.2|προσαγωγη|Access
+=access~An introduction to someone important.
+l:'We boast' in 5:2, 5:3 and 5:11 is the word Paul used for a fault in 2:17 and 3:27. Now there's a right kind.
+5.4|δοκιμη|Proven character
+=character~What is left after testing.
+=experience~The KJV.
+l:Used of metal that has been tried in the fire. The word is found only in Paul in the New Testament.
+p:Be careful to whom you quote 5:3-4, and when. He's speaking of his own troubles, with 'we'.
+5.5|εκχεω|Love poured out
+=poured into our hearts~A perfect tense: poured, and still there.
+=God's love for us~The likely sense.
+=our love for God~Augustine's reading.
+5.8|συνιστημι|God shows his love
+=shows, proves~Present tense. The death is in the past, and the showing goes on.
+p:'While we were still sinners.' Nothing had to be tidied up first.
+5.11|καταλλαγη|Reconciliation
+=reconciliation~Making enemies into friends.
+=atonement~The KJV, and the only time it uses the word in the New Testament. Tyndale made 'at-one-ment' popular in English.
+l:Used outside the Bible for ending a quarrel, or a couple getting back together (1 Corinthians 7:11).
+5.14|τυπος|A type of the one to come
+=a type, a pattern~The mark left by a blow, and so a mould or pattern.
+q:Does the argument need Adam to have been a real individual? Paul seems to have assumed so. Some Christians think that the point stands or falls with it. Others say that it depends on what Christ did, and on the plain fact that everyone sins and dies.
+5.18|πας|Life for all
+=justification and life for all~'All' and 'all'.
+q:If 'all' in the first half means everybody, does it in the second? Those who hope that everyone will be saved in the end start here. Others point to 'those who receive' in 5:17. The Greek has the same word both times.
+5.20|υπερπερισσευω|Grace increased all the more
+=abounded all the more~Paul puts ὑπέρ, 'super-', on a verb that already means overflow.
+
+6.1|επιμενω|Shall we go on sinning?
+=continue~Stay on in, as a tenant stays.
+p:If nobody ever asks you this question after a sermon on grace, you may not have preached it as strongly as Paul did.
+6.4|συνθαπτω|Buried with him
+=buried with~One of a string of words starting with σύν, 'with': buried with, united with, crucified with, live with.
+l:Circle the σύν- words in 6:4-8. Greek lets him glue 'with' to anything.
+6.5|συμφυτος|United, or planted together?
+=united~Grown together, as a graft does.
+=graft~Tyndale: 'yf we be graft in deeth lyke vnto him'.
+=planted together~The KJV, from a mistaken link with 'plant'.
+6.6|ανθρωπος|The old self
+=our old self~Modern.
+=our old man~Literal. The person we were in Adam.
+q:'The body of sin' doesn't say that bodies are sinful. In 6:13 the same body is offered to God.
+6.11|λογιζομαι|Count yourselves
+=consider, reckon~The accounting word from chapter 4, and the first thing in the letter that readers are told to do.
+p:After five and a half chapters of what has been done, here is the first thing to do. And it's to think.
+6.13|οπλον|Instruments, or weapons?
+=instruments~Tools.
+=weapons~The usual sense, and what the word means in 13:12.
+6.17|τυπος|The pattern of teaching
+=to which you were handed over~You'd expect 'that was handed over to you'. He turns it round: they were handed to the teaching.
+6.23|οψωνιον|The wages of sin
+=wages~A soldier's pay, or rations.
+p:Sin pays what it owes, on time. God doesn't pay. He gives.
+l:χάρισμα, 'gift', is from χάρις, grace.
+
+7.1|κυριευω|Bound while alive
+=has authority over~The verb behind 'lord'.
+p:The marriage in 7:2-3 is an illustration about the law. It isn't a full teaching on divorce, and Paul didn't mean it to trap anyone.
+7.4|θανατοω|You died to the law
+=you were put to death~Passive.
+l:In the picture the husband dies. In the application the reader dies. The image breaks halfway, as pictures do.
+7.6|παλαιοτης|Spirit and letter
+=not in the oldness of the letter~Literal.
+=not in the old way of the written code~Clearer.
+7.7|επιθυμεω|You shall not covet
+=covet~Traditional.
+=desire~The plain word.
+l:The tenth commandment is the only one about something that nobody can see.
+7.9|ζαω|I was once alive
+=I was alive apart from the law once~When?
+q:As a child? Or is this Adam's voice, before the commandment came? The word 'deceived' in 7:11 is the one Eve uses in Genesis 3:13, which favours a story bigger than Paul's own.
+7.14|σαρκινος|Of flesh
+=of the flesh, unspiritual~Made of flesh.
+=carnal~The KJV.
+l:Now the tenses change to present, and stay that way. That is the main argument for hearing Paul speak about himself as he is.
+7.24|ταλαιπωρος|Wretched man
+=wretched~Worn out by misery.
+p:He cries 'who will rescue me?', not 'what must I do?' And then he thanks God, and then in 7:25b he goes back to the struggle. It's untidy, and true to life.
+7.23|αντιστρατευομαι|A war inside
+=waging war against~A military word.
+p:Anyone who has fought an addiction will recognise this. If that's you, Paul's answer wasn't to try harder by himself. Ask for help.
+
+8.2|νομος|The law of the Spirit
+=the law of the Spirit~Is it God's law, seen rightly?
+=the principle of the Spirit~Or 'law' in the sense of a power at work?
+l:Manuscripts also differ on whether it 'set you free' or 'set me free'. One letter: σε or με.
+8.3|ομοιωμα|In the likeness of sinful flesh
+=in the likeness~Really human, without saying that he sinned. Each word is chosen with care.
+=as a sin offering~For περὶ ἁμαρτίας, the phrase used for that sacrifice in the Greek Old Testament.
+8.6|φρονημα|The mind set on
+=the mind set on the flesh~Mindset, direction.
+=to be carnally minded~The KJV.
+8.15|υιοθεσια|Adoption
+=adoption~Literally 'placing as a son'. In Roman law the adopted child lost old debts and became a full heir.
+p:Roman nobles, emperors among them, adopted heirs. It wasn't second best. And daughters are included: 8:16 changes to 'children'.
+8.15|αββα|Abba, again
+=Abba, Father~The Aramaic word, in a Greek letter, to Rome.
+q:Why would Greek speakers in Italy pray in Aramaic, unless the word had come down from Jesus himself? It's one of the small threads that go back to him.
+8.22|συστεναζω|Groaning together
+=groaning together in the pains of childbirth~Not a death rattle but labour.
+l:Three things groan here: creation (8:22), we (8:23) and the Spirit (8:26).
+8.26|αλαλητος|Too deep for words
+=with groanings too deep for words~Unspoken.
+=which cannot be uttered~The KJV.
+p:On days when you can't pray, this says that it's being done for you.
+8.33|εγκαλεω|Who will bring a charge?
+=it is God who justifies~As a statement.
+=God, who justifies?~As another question. The punctuation is modern.
+8.37|υπερνικαω|More than conquerors
+=more than conquerors~Geneva and the KJV, and hard to better.
+=we overcome strongly~Tyndale.
+l:ὑπέρ again: 'super-conquer'. It seems to be Paul's own kind of word.
+p:'In all these things', not 'instead of' them. The list just before has hunger and the sword on it.
+8.38|αρχη|Angels, rulers and powers
+=rulers~Human or spiritual?
+=height nor depth~Terms from astrology for a star's highest and lowest point, perhaps.
+p:He's running through everything that people feared might control them. None of it can.
+
+9.3|αναθεμα|I could wish myself cursed
+=accursed, cut off~Given up to destruction.
+p:He'd trade places with them. Whatever chapters 9-11 mean, they start with grief and not with a theory.
+9.5|θεος|Is Christ called God here?
+=Christ, who is God over all, blessed for ever~With a comma.
+=Christ. God, who is over all, be blessed for ever~With a full stop.
+l:It all turns on punctuation that Paul didn't write.
+q:Grammar rather favours the first. Paul's habit elsewhere of keeping 'God' for the Father favours the second. Good translations differ, and most of them have a footnote.
+9.18|σκληρυνω|He hardens whom he wills
+=hardens~The word used of Pharaoh in Exodus.
+q:In Exodus sometimes God hardens Pharaoh's heart, and sometimes Pharaoh hardens his own. Some readers find comfort in God's freedom here and others find it frightening. Paul lets someone object, 'why does he still find fault?', and doesn't really give the answer that we'd like.
+9.21|κεραμευς|The potter
+=the potter~From Isaiah and Jeremiah 18.
+p:In Jeremiah 18 the pot goes wrong and the potter reworks it. The clay isn't thrown away.
+9.22|καταρτιζω|Fitted for destruction
+=prepared for destruction~By God? The verse doesn't say who did it.
+=who have fitted themselves~If the form is middle.
+l:In 9:23 the wording changes: God 'prepared beforehand' the others. The difference may be deliberate.
+9.32|προσκομμα|The stumbling stone
+=stumbling stone~Isaiah 8:14 and 28:16 joined together.
+l:1 Peter 2:6-8 joins the same two verses, so Christians probably had a ready-made list.
+
+10.2|ζηλος|Zeal without knowledge
+=zeal~Passion for God.
+p:He's describing his own younger self. He is hard on nobody here that he hasn't been.
+10.8|ρημα|The word is near you
+=the word is near you~From Deuteronomy 30:14, about the law. He hears Christ in it.
+q:In Deuteronomy it means that the commandments can be kept. Paul turns it to say something else. Jewish teachers read Scripture with that kind of freedom, though it isn't how we'd do it.
+10.9|ομολογεω|Jesus is Lord
+=Jesus is Lord~Two words in Greek, and probably the oldest Christian creed.
+l:In the Greek Old Testament κύριος stands for God's name. In Rome it was also a title of Caesar's.
+p:It is a statement of loyalty. In that city it could cost you.
+10.14|πως|How will they hear?
+=how then shall they call?~A chain of four questions, each hanging on the one before.
+10.17|ακοη|Faith comes from hearing
+=from hearing~The act.
+=from what is heard~The message.
+l:The oldest copies have 'the word of Christ'. The KJV has 'the word of God'.
+10.18|φθογγος|Their voice has gone out
+=their voice~Psalm 19, about the stars.
+
+11.1|απωθεω|Has God rejected his people?
+=by no means!~His plainest answer in the letter.
+p:Put this over the door of any sermon on Judaism.
+11.5|λειμμα|A remnant
+=a remnant~What is left over.
+11.6|χαρις|Grace is no longer grace
+=otherwise grace would no longer be grace~The oldest manuscripts stop here.
+q:The KJV goes on: 'but if it be of works, then is it no more grace'. Somebody balanced the sentence. It's true to Paul, and he probably didn't write it.
+11.11|παραπτωμα|Did they stumble so as to fall?
+=trespass~Usual.
+=false step~Keeps the picture going.
+p:He sees good coming out of a painful 'no', and expects a greater good from the 'yes' that he still hopes for.
+11.17|αγριελαιος|The wild olive branch
+=grafted in~Gentiles are the wild shoot.
+q:Gardeners graft good shoots onto wild stock, not the reverse. Paul admits that it's 'contrary to nature' (11:24). Either that is the point, or he wasn't a gardener.
+p:'Do not boast over the branches. You do not support the root; the root supports you.' The church forgot that verse for centuries, and Jews paid for it.
+11.25|πωρωσις|A partial hardening
+=a hardening~Like a callus.
+=blindness~The KJV.
+l:ἀπὸ μέρους, 'in part', could go with the hardening, with Israel, or with both.
+11.29|αμεταμελητος|Cannot be taken back
+=irrevocable~From the Latin.
+=without repentance~The KJV, which now sounds as if it's about us. It means that God has no regrets.
+11.33|βαθος|Oh, the depth
+=how unsearchable~After three chapters of argument he ends in a hymn.
+p:He doesn't solve it. He stops, and sings. That's a respectable way to end a hard subject.
+
+12.1|παριστημι|Offer your bodies
+=present~A word for bringing a sacrifice.
+p:'Bodies', not 'souls'. What you do with your hands on Monday is the worship.
+12.2|συσχηματιζω|Conformed and transformed
+=do not be conformed~Don't be pressed into the pattern.
+=fassion not youre selves~Tyndale's spelling, and a good translation.
+l:Both verbs are passive or middle: 'don't let yourself be shaped... let yourself be changed'. The second gives us 'metamorphosis'.
+12.3|σωφρονεω|Sober judgement
+=think with sober judgement~Sanely.
+l:Four words from the root φρονέω, 'think', in one verse. He's having fun.
+p:Not too highly. He doesn't say 'think badly of yourself'. He says be accurate.
+12.6|χαρισμα|Gifts that differ
+=gifts~Things given by grace.
+p:Look at the list: serving, encouraging, giving, being kind. Most of these you'd miss only if they stopped.
+12.9|ανυποκριτος|Love without a mask
+=genuine, sincere~Literally 'un-hypocritical'. A ὑποκριτής was an actor.
+l:From here to 12:13 there's hardly a main verb. It reads like quick notes, or like Hebrew proverbs.
+12.11|κυριος|Serving the Lord, or the time?
+=serving the Lord~κυρίῳ, in nearly all manuscripts.
+=serving the time~καιρῷ, in a few, and in Luther's Bible.
+l:The words were often shortened, and then looked much alike.
+12.13|διωκω|Chasing hospitality
+=pursue hospitality~Go after it.
+l:The same verb means 'persecute' in the very next line (12:14). Pursue strangers with kindness, and bless those who pursue you.
+12.19|οργη|Leave room for the wrath
+=leave it to the wrath of God~'Of God' is added.
+p:Not getting even isn't the same as not getting justice. You may still call the police. In 13:4 that's what the authorities are for.
+
+13.2|αντιτασσω|Whoever resists
+=resists~Lines up against, a military word.
+q:Was Paul naive? He wrote this in Nero's early, quieter years. A few years later that government very probably killed him. Some think that he meant a particular temptation, perhaps to refuse taxes, and not a rule for every government. In the last century the verse was quoted to defend Nazi and apartheid rule, and Christians who resisted both had to read it again.
+13.4|διακονος|God's servant
+=servant, minister~διάκονος, the word used for Phoebe in 16:1. It's why we say 'minister' of a government.
+l:'For your good' limits it. An authority that does the opposite isn't doing the job he describes.
+13.7|φορος|Taxes
+=taxes~Tribute and customs, two different kinds.
+q:The Roman historian Tacitus says that people were complaining loudly about indirect taxes around AD 58. That fits the date of the letter very well.
+13.8|οφειλω|Owe nothing but love
+=owe no one anything~Not a ban on loans so much as a joke about the one debt you never finish paying.
+13.10|πληρωμα|Love fulfils the law
+=the fulfilling of the law~What fills it up.
+p:'Love does no harm to a neighbour.' It's a modest test, and a searching one.
+13.12|αποτιθημι|Put off, put on
+=cast off~Like night clothes.
+q:Augustine tells how he heard a child's voice say 'take up and read', opened at 13:13-14, and was changed. One paragraph turned the history of the Western church.
+13.14|προνοια|Make no provision
+=make no provision for the flesh~Don't plan for it.
+p:Practical advice. Don't keep in the house what you're trying to give up.
+
+14.1|διαλογισμος|Not to argue over opinions
+=quarrel over opinions~Welcome people, but not in order to win.
+14.2|λαχανον|Vegetables
+=vegetables~The 'weak' avoid meat.
+q:Who were they? Probably Jewish believers, or Gentiles with Jewish habits, avoiding meat that might not be kosher or had been offered to idols. That is a good guess and no more. He never names them.
+14.5|πληροφορεω|Fully convinced
+=be fully convinced in his own mind~Filled to the brim.
+p:Two people can do opposite things and both be honouring God. The apostle says so in as many words.
+14.10|βημα|The judgement seat
+=judgement seat of God~The oldest manuscripts.
+=of Christ~The KJV and later copies, matching 2 Corinthians 5:10.
+l:βῆμα is the platform a governor sat on, as Pilate did in John 19:13.
+14.13|σκανδαλον|A stumbling block
+=stumbling block, trap~It gives us 'scandal', but it means to make someone fall, not to shock them.
+p:Being offended by something isn't the same as being harmed by it. This is about harm.
+14.17|βασιλεια|The kingdom of God
+=righteousness, peace and joy~One of the few times Paul uses the phrase that Jesus used constantly.
+14.23|διακρινω|Whoever has doubts
+=whoever doubts is condemned if he eats~About acting against your own conscience.
+q:It isn't about doubting God. It's about doing something while you believe it's wrong. Don't let anyone use 'whatever is not from faith is sin' against your honest questions.
+
+15.1|βασταζω|Carry the weak
+=bear with~Put up with.
+=carry~The plain sense of the verb, as you'd carry a load.
+15.4|υπομονη|Endurance and encouragement
+=endurance~Staying under a load without collapsing.
+p:'Whatever was written was written for our learning.' It's Paul's one-line answer to why we'd read old books.
+15.8|περιτομη|A servant of the circumcised
+=Christ became a servant to the Jewish people~Plain.
+l:Then four quotations in a row, from the Law, the Prophets and the Psalms, all with 'Gentiles' in them.
+15.16|λειτουργος|A priestly service
+=minister~General.
+=one who does priestly work~The language here is of temple and offering. It gives us 'liturgy'.
+15.19|ιλλυρικον|As far as Illyricum
+=Illyricum~The coast across from Italy, now Albania and its neighbours.
+q:Acts never says that he went there. It's one more reminder that Acts tells us only part.
+15.26|κοινωνια|A contribution
+=contribution~Money.
+=fellowship~The same word. Sharing had a price.
+p:Gentile churches raised money for the poor in Jerusalem. He was frightened about the trip (15:31) and he was right: it led to his arrest.
+15.31|απειθεω|The unbelievers in Judea
+=the disobedient, the unbelievers~See John 3:36.
+q:Will Jerusalem accept the money? Acts mentions the gift only in passing (24:17), and never says whether it was welcomed. That's an odd silence.
+
+16.3|πρισκα|Prisca and Aquila
+=Prisca~Paul's form.
+=Priscilla~The pet form, in Acts and the KJV.
+p:She is named first here and in most places. They 'risked their necks' for him, and nobody recorded how.
+16.5|εκκλησια|The church in their house
+=the church in their house~There were no church buildings.
+q:At least three, and perhaps five or more, separate groups can be seen in this list. The letter isn't addressed to 'the church in Rome', and that may be why.
+16.13|ρουφος|Rufus and his mother
+=chosen in the Lord~A choice Christian.
+q:Mark 15:21 says that the man who carried the cross was 'the father of Alexander and Rufus', as if his readers knew them. If Mark wrote in Rome this could be the same Rufus. It was a common name, so it's a pleasing possibility and no more.
+p:'His mother, who has been a mother to me too.' Even Paul needed one.
+16.16|φιλημα|Greet one another
+=a holy kiss~See 2 Corinthians 13:12.
+p:He greets twenty-six people by name, and several households. About a third are women. More women than men are praised for hard work.
+16.18|κοιλια|Their own bellies
+=their own appetites~The meaning.
+=their own belly~Literal.
+q:After fifteen chapters asking for welcome, a sudden sharp warning. Some think that 16:17-20 was added later. Others say that he has taken the pen himself, as he did in Galatians 6:11.
+16.20|συντριβω|Crush Satan under your feet
+=the God of peace will soon crush~Peace, crushing.
+l:An echo of Genesis 3:15, and the only one in Paul.
+16.22|τερτιος|I, Tertius
+=I, Tertius, who wrote this letter~The secretary says hello.
+p:For one line the man with the pen looks up. His name means 'Third', a common slave name.
+16.23|οικονομος|Erastus, the city treasurer
+=treasurer~Or steward, or a lower official.
+q:A paving stone at Corinth names an Erastus who paid for the pavement in return for his public office. He's often said to be this man. The date of the stone and the match between the two titles are both disputed.
+!1.12~He hopes that they'll encourage each other. Even an apostle expects to receive.~Whom do you only ever give to, and never let give to you?
+!2.1~What we judge most sharply in others is often close to home.~What fault in other people makes you angriest, and why?
+!2.4~Kindness gives people room to change.~Where has patience worked better than pressure?
+!4.18~He looked at the facts and still hoped.~What would honest hope look like, with nothing pretended?
+!5.8~Being loved before you've earned it changes how you treat other people.~Who loved you before you'd done anything to deserve it?
+!6.21~'What benefit did you get from those things?' It's a practical question.~Which habit costs more than it gives?
+!8.22~The natural world is described as sharing in our troubles.~What could you do for the bit of it near you?
+!8.26~It's all right not to have the words.~With whom can you sit without talking?
+!12.3~Neither puffed up nor run down: accurate.~What are you honestly good at, and honestly not?
+!12.10~Try to outdo each other in showing respect.~Whom could you honour out loud this week?
+!12.16~Don't be proud, and be ready to mix with ordinary people.~Who isn't in your circle, and why?
+!12.21~Don't be overcome by evil. Overcome it with good.~What good thing could you do in reply?
+!13.8~Pay what you owe, and then keep owing love.~Is there a debt, of money or thanks, that you could settle?
+!13.10~'Love does no harm.' That's a low bar, and hard to clear.~Who might be hurt by something you're about to do?
+!14.13~Decide not to put an obstacle in someone's way.~What do you enjoy that is hard for somebody near you?
+!14.19~Aim for what makes peace and builds up.~In your next disagreement, what would building look like?
+!15.2~Please your neighbour for his good. Not everything that pleases does good.~What kindness would really help, not just look nice?
+!16.2~'Give her any help she may need, for she has helped many.'~Who has helped everyone, and never asks?
+?Who started the church in Rome?~doubtful~Not Paul, who hadn't been there when he wrote. Tradition says Peter, but Paul greets a long list of people and doesn't mention him. Visitors from Rome are in the crowd at Acts 2:10, and ordinary travellers and traders may have carried the news. Nobody knows.~1.7,16.3
+?Were the Jews thrown out of Rome?~debated~Acts 18:2 says that Claudius ordered all Jews to leave. The Roman writer Suetonius says that he expelled them because of disturbances 'at the instigation of Chrestus', which may be a garbled 'Christ'. The usual date, AD 49, comes from a writer of the fifth century, and some prefer 41.^Many explain Romans by it: Jewish believers came home to find the churches run by Gentiles, and there was friction. That fits chapters 11 and 14 well. It is still a reconstruction, and the letter never mentions the expulsion.~14.1,11.17
+?Is Erastus named on a stone in Corinth?~debated~A pavement inscription names an Erastus who held the office of aedile. The date of the stone is disputed, and so is whether Paul's word for the job means the same office. Some scholars doubt that Paul's Erastus was even a believer.~16.23
+?Why did Paul write Romans?~debated~He says that he wants their help for a mission to Spain (15:24, 28). But that doesn't explain eleven chapters of argument. Other reasons offered: to settle a quarrel between 'weak' and 'strong', to answer rumours about his teaching (3:8), or to rehearse what he'd have to defend in Jerusalem. Most now think that it was more than one of these.~15.24,3.8

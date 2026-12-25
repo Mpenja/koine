@@ -1,0 +1,7 @@
+# Made by the build, or downloaded for it
+build/
+dist/
+sources/
+node_modules/
+__pycache__/
+.DS_Store

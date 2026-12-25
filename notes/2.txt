@@ -1,0 +1,319 @@
+@LUK
+#who~debated~Anonymous, but by the same writer as Acts, and tradition says Luke, a companion of Paul. The 'we' passages in Acts support that. Differences between Acts and Paul's letters make others doubt it.
+#when~debated~Usually AD 80-90, though some say the early 60s because Acts stops before Paul's trial.
+#greek~Among the best Greek in the New Testament. The first four verses are one long, elegant sentence.
+#read~The Gospel of outsiders: the poor, women, Samaritans, tax collectors. Songs at the start, meals throughout.
+1.3|ακριβως|Carefully investigated
+=having followed everything carefully~Research language.
+=perfect understanding of all things~The KJV, which claims rather more.
+l:The verses before this are the most classical sentence in the New Testament. In 1:5 the style changes and starts to sound like the Greek Old Testament.
+q:Luke says that he wasn't an eyewitness. He used sources, and he says so. That is what we'd ask of a historian, and it means we can ask a historian's questions of him.
+1.28|χαριτοω|Full of grace, or favoured?
+=highly favoured one~The sense of the Greek perfect passive.
+=full of grace~From the Latin, gratia plena.
+l:χαῖρε is the ordinary 'hello', and also 'rejoice'. It plays on the sound of κεχαριτωμένη.
+q:Catholic and Protestant readers have built different things on this one word. The Greek says that she has been given favour, and doesn't explain more.
+1.34|γινωσκω|I do not know a man
+=since I am a virgin~The meaning.
+=seeing I know not a man~The KJV. Literal: 'know' for sexual relations is a Hebrew idiom.
+1.46|μεγαλυνω|My soul magnifies
+=magnifies~From the Latin, hence 'the Magnificat'.
+=tells the greatness of~What it means.
+p:A pregnant girl sings about rulers falling and the hungry eating. It isn't a lullaby.
+2.2|απογραφη|The census of Quirinius
+=this was the first registration, when Quirinius was governor~The natural reading.
+=this registration was before Quirinius was governor~Possible for πρώτη, but strained.
+q:A real problem. Josephus puts the census of Quirinius in AD 6, some ten years after Herod died. Suggested solutions include an earlier census or an earlier term of office, and there's no firm evidence for either. Many scholars think Luke has the date wrong.
+2.7|καταλυμα|No room at the inn?
+=inn~The KJV and tradition.
+=guest room~The word's meaning in 22:11. Luke has another word for an inn, πανδοχεῖον, in 10:34.
+p:So perhaps not a heartless innkeeper but a crowded family house, with the baby laid in the feeding trough. The pageant may need rewriting.
+2.14|ευδοκια|Peace, good will
+=peace among people whom he favours~The oldest manuscripts: εὐδοκίας, genitive.
+=peace, good will toward men~The KJV, from later copies: εὐδοκία, nominative.
+l:One letter, a sigma at the end of the line, separates the two.
+2.49|πατηρ|My Father's house, or business?
+=in my Father's house~The more likely sense.
+=about my Father's business~The KJV.
+l:Literally 'in the things of my Father'. There's no noun.
+p:Every parent who has lost a child in a crowd knows the feeling in 2:48.
+3.23|νομιζω|As was supposed
+=as was supposed~Luke's careful aside about Joseph.
+q:From here the list runs back to Adam, and differs from Matthew's. See the note on Matthew 1:1.
+4.18|αφεσις|Release
+=liberty, release~For captives.
+=forgiveness~The same word, in 1:77 and 24:47.
+l:One Greek word covers letting prisoners go, cancelling debts and forgiving sins.
+p:Is the good news spiritual or social? Luke's word doesn't divide the two.
+5.10|ζωγρεω|Catching people
+=you will catch people~Standard.
+=you will take people alive~Closer. The verb means to capture alive.
+p:Fish die when they're caught. He picks a verb for keeping things alive.
+6.20|πτωχος|Blessed are you who are poor
+=poor~πτωχός is destitute, a beggar, not just hard up.
+p:Matthew has 'poor in spirit'. Luke adds 'woe to you who are rich'. Preach both, in different weeks if need be.
+7.35|σοφια|Wisdom and her children
+=wisdom is proved right by all her children~By the people who follow her.
+l:Wisdom is a 'she' in Greek and Hebrew, and a person in Proverbs 8.
+7.47|οτι|Forgiven because she loved?
+=her many sins are forgiven, as her great love shows~Love is the evidence.
+=her many sins are forgiven, because she loved much~Love is the reason.
+l:ὅτι can give a cause or the grounds for knowing something. The parable before it (7:41-43) favours evidence.
+p:She isn't named, and Luke never says what her sin was. She isn't Mary Magdalene, who turns up separately in 8:2.
+8.2|μαγδαληνη|Mary called Magdalene
+=Magdalene~Probably 'from Magdala', on the lake.
+q:The idea that she'd been a prostitute isn't in the Bible. It was spread by a sermon of Pope Gregory in 591 that joined three women into one.
+8.3|διακονεω|Women who paid the bills
+=who provided for them~Usual.
+=who served them~Literal. The root also gives us 'deacon'.
+p:The travelling group ran on these women's money.
+9.31|εξοδος|His exodus
+=departure~Smooth.
+=exodus~The actual word.
+p:Moses stands there talking about an exodus. Luke wants you to notice.
+9.55|στρεφω|He turned and rebuked them
+=he turned and rebuked them~The oldest manuscripts stop here.
+q:The KJV has more: 'the Son of man is not come to destroy men's lives, but to save them.' It's a lovely line, missing from the earliest copies. True in spirit, and doubtful as text.
+10.1|εβδομηκοντα|Seventy, or seventy-two?
+=seventy-two~Some of the earliest witnesses.
+=seventy~Many others, and the KJV.
+q:Editors really can't decide. Both numbers have Old Testament echoes.
+10.29|πλησιος|Who is my neighbour?
+=neighbour~Literally 'the one near'.
+p:He asks who counts as one. Jesus answers with who acted like one. The hero belongs to the people the listeners despised.
+10.42|μερις|The better part
+=the good portion~Standard. It can also mean a helping of food.
+l:The text has 'good', though many versions say 'better'. It isn't said that Martha's part is bad.
+p:To 'sit at someone's feet' was to be their student. The surprise is that Mary is learning with the men. Be kind to Martha; someone had to cook.
+11.2|πατηρ|The shorter prayer
+=Father~The oldest manuscripts, with no 'our... in heaven'.
+q:Luke's version is shorter than Matthew's. Later copies filled it out to match the one people said in church.
+11.8|αναιδεια|Persistence, or shamelessness?
+=because of his persistence~Popular, but not what the word means.
+=because of his shameless boldness~Closer.
+=to avoid shame~If the 'shame' is that of the man in bed.
+14.26|μισεω|Hate your father and mother?
+=hate~Literal.
+=love less~The sense of the idiom, as in Matthew 10:37.
+p:Say plainly that this isn't permission to abandon people or treat them badly. The commandment to honour parents stands.
+q:Cults have used this verse to cut people off from their families. If somebody uses it on you that way, be careful of them.
+15.13|ασωτως|The prodigal
+=in reckless living~What the word means.
+=riotous living~The KJV.
+l:'Prodigal' means wasteful. It's from the old chapter heading, and isn't in the story.
+p:Verse 30, about prostitutes, is the older brother's claim. Luke's narrator doesn't say it.
+15.20|τρεχω|He ran
+=he ran~Standard.
+p:He was looking out for him, since he saw him 'while he was still far off'. The speech the boy had rehearsed is cut short.
+16.9|μαμωνας|Unrighteous mammon
+=worldly wealth~Interpreted.
+=unrighteous mammon~Literal.
+q:The parable of the dishonest manager is probably the hardest one he told. Is the boss praising a crook? Even the sayings after it seem to be trying out different morals.
+16.23|αδης|Hades
+=Hades~The place of the dead.
+=hell~The KJV, which uses one English word for several Greek ones.
+q:Is this a map of the afterlife or a story with a sting? Tales of reversal after death were well known. The rich man's fault is simple: there was a man at his gate.
+17.21|εντος|The kingdom is within you?
+=in your midst~Likely, since he's speaking to Pharisees.
+=within you~The more usual sense of the word, and the KJV.
+=within your reach~Suggested from everyday papyri.
+18.13|ιλασκομαι|Be merciful to me
+=be merciful~Usual.
+=be atoned toward me~The verb belongs to the language of sacrifice, and he's standing in the temple.
+l:He calls himself 'the sinner', with the article.
+19.8|διδωμι|I give, or I will give?
+=I am going to give~Zacchaeus changes his life here.
+=I give~The plain present: he already does this, and has been judged wrongly.
+p:Either way Jesus invites himself to lunch first and the money comes afterwards.
+22.19|υπερ|The longer words at supper
+=which is given for you; do this in remembrance of me~In almost all manuscripts.
+q:One old line of copies leaves out 22:19b-20. Most scholars keep the longer text, and some aren't sure.
+22.36|μαχαιρα|Buy a sword
+=sword~Or a long knife.
+p:Then in 22:38 'it is enough', and in 22:51 'no more of this', as he heals the man who has been cut. Whatever he meant, it wasn't an armed fight.
+22.44|θρομβος|Like drops of blood
+=like great drops of blood~'Like' may describe size or colour.
+q:Verses 43-44 are missing from several very early manuscripts. Did somebody add them to stress how human he was, or remove them because he seemed too weak? Good scholars argue both ways.
+23.34|αφιημι|Father, forgive them
+=forgive them, for they do not know what they do~Beloved, and in most copies.
+q:Missing from P75, Vaticanus and others. Some think it was left out by copyists who couldn't believe that God had forgiven the people responsible. Others think it was added early. Either way, Stephen prays much the same in Acts 7:60.
+23.43|σημερον|Today in paradise
+=Truly I tell you, today you will be with me~The usual punctuation.
+=Truly I tell you today, you will be with me~Moves the comma, and so avoids 'today'.
+l:Commas are modern. 'Truly I tell you' normally stands alone, which favours the first.
+24.11|ληρος|An idle tale
+=nonsense~Close to the word, which was used of delirious talk.
+=idle tales~The KJV.
+p:The first Easter sermon was preached by women, and the apostles thought it was rubbish.
+24.31|διανοιγω|Their eyes were opened
+=opened~The same verb used of the Scriptures in 24:32.
+p:They walked with him for hours and didn't know him. They knew him when he broke bread.
+!3.11~The first instructions are practical: if you have two coats, share.~What do you have two of?
+!6.31~Do for others what you'd like done.~Who in your day is easy to overlook?
+!6.38~The measure you use tends to come back to you.~How generous is the measure you use for other people's mistakes?
+!9.25~You can gain everything and lose yourself doing it.~What is success costing you right now?
+!10.34~Oil, wine, his own animal, two nights' money, and a promise to come back. Help with follow-through.~Whom did you help once and never check on?
+!10.41~'You are worried and upset about many things.' It's said with her name, twice, which is tender.~What are you busy with that isn't needed?
+!12.15~Life doesn't consist of possessions, as people on their last day seem to know.~What would you still want if nobody could see it?
+!14.13~Invite people who can't invite you back.~Who never gets asked?
+!15.20~He runs before he hears the apology.~Whom would you run to meet?
+!17.15~Ten were helped, and one came back to say thank you.~Whom have you never properly thanked?
+!19.5~He notices a man up a tree whom everyone else resents.~What might you learn if you had lunch with someone you've written off?
+!21.3~The size of a gift is measured by what's left.~Who gives a lot that nobody counts?
+?When was the census?~debated~Luke links the birth both to Herod (1:5) and to a census under Quirinius (2:2). As far as the other records show, these were about ten years apart. No proposed solution has general support.~2.2
+?Do the birth stories agree?~debated~Matthew has wise men, Herod and Egypt. Luke has a census, shepherds and the temple, and then a quiet return to Nazareth. They agree on Bethlehem, Mary, Joseph and the virgin conception, and little else. They can be fitted together, but neither shows any sign of knowing the other's story.~2.7,2.39
+?Where did Jesus appear after Easter?~debated~In Luke it's all in and around Jerusalem, and he tells them to stay there (24:49). In Matthew and Mark they're sent to Galilee. John has both. Luke's ending also reads like a single day, while his own Acts 1:3 says forty.~24.13,24.49
+@ACT
+#who~debated~The author of Luke. The narrator says 'we' in some of the travel chapters, starting at 16:10. That is either Luke himself, or a diary he used, or a style of writing.
+#when~debated~Usually AD 80-90. Others say about 62, since it stops with Paul still under house arrest, or as late as the early second century.
+#greek~Good literary Greek, with a wide vocabulary. Sea-travel words in chapter 27 will send you to the dictionary.
+#read~How a small group in Jerusalem reached Rome in thirty years. About a quarter of it is speeches.
+1.8|μαρτυς|Witnesses
+=witnesses~People who say what they've seen.
+l:Our word 'martyr' comes from this, because of what happened to so many of them.
+1.18|πρηνης|The death of Judas, again
+=falling headlong~Usual.
+=swelling up~An old alternative.
+q:Matthew says that he hanged himself and the priests bought the field. Acts says he bought it and fell. Two traditions, and no agreed way to combine them.
+1.26|κληρος|Casting lots
+=lots~Marked stones, used to leave a choice to God.
+p:They never do it again after Pentecost.
+2.3|γλωσσα|Tongues
+=tongues~Of fire here, and of speech in 2:4.
+=languages~The meaning in 2:6-11, where people hear their own.
+l:The same word for the thing in your mouth and what comes out of it.
+q:Is this the same as the 'tongues' in 1 Corinthians 14, which nobody understands without an interpreter? Many think they're different experiences.
+2.38|εις|Baptised 'for' forgiveness
+=for the forgiveness of sins~Purpose, the usual sense.
+=because of forgiveness~Suggested by some who hold that forgiveness comes first.
+p:Churches differ on how baptism and forgiveness fit together, and this is one of the verses they discuss.
+2.42|κοινωνια|Fellowship
+=fellowship~Traditional, though it now suggests coffee.
+=sharing, common life~Closer. 2:44 says that they had 'all things common', κοινά.
+p:They sold property to look after each other. Was it a rule for all time or a moment? Acts 5:4 says it was voluntary.
+3.21|αποκαταστασις|Restoration of all things
+=restoration~Putting everything back as it should be.
+q:Some early Christians, Origen among them, built a hope on this word that all would finally be saved. Others limit it to what the prophets promised.
+4.13|αγραμματος|Unschooled
+=uneducated~Without formal training in the law.
+=illiterate~Possible. The word can mean that.
+l:The other word, ἰδιώτης, is a layman, not an 'idiot', though that's where our word comes from.
+5.4|ψευδομαι|Ananias and Sapphira
+=you have lied~Not to people but to God.
+q:A hard story. The sin is the lie, not keeping the money. But two sudden deaths trouble most readers, and Luke only says that 'great fear' came on everyone. It's honest to be troubled.
+6.2|διακονεω|Serving tables
+=to serve tables~Food, or perhaps money tables.
+l:The same root is used for 'the ministry of the word' in 6:4. Both are service.
+p:The church's first internal row was over fairness between two language groups. The seven they chose all have Greek names.
+7.16|αβρααμ|A mix-up in Stephen's speech?
+=the tomb that Abraham bought~In Shechem, says Stephen.
+q:In Genesis, Abraham bought a tomb at Hebron, and it was Jacob who bought land at Shechem. Either Stephen shortened two stories into one, or he slipped, or Luke reported what he'd heard.
+8.10|δυναμις|Simon and the 'Great Power'
+=the power of God that is called Great~A title people gave him.
+l:'Simony', buying church office, is named after him (8:18).
+8.27|ευνουχος|The Ethiopian
+=eunuch~Barred from the temple assembly by Deuteronomy 23:1, though Isaiah 56 promises him a place.
+l:'Ethiopia' was the kingdom of Kush, in today's Sudan. Candace was a title of its queens.
+p:'What prevents me from being baptised?' In his old world, plenty did. Philip can't think of anything.
+8.37|φιλιππος|A verse that comes and goes
+=(omitted or footnoted)~It isn't in the oldest manuscripts.
+q:'If you believe with all your heart, you may.' It's an early baptism formula that somebody wrote in, and it reached the KJV by way of Erasmus.
+9.7|ακουω|Did they hear the voice?
+=hearing the voice but seeing no one~Here.
+q:In 22:9 Paul says they 'did not hear' the voice. The grammar differs slightly (genitive here, accusative there), and some translate 'did not understand'. Others say that Luke simply didn't mind telling it two ways. He tells this story three times.
+9.36|μαθητρια|A woman disciple
+=disciple~The feminine form, found only here in the New Testament.
+p:Tabitha. They showed Peter the clothes she had made. That was her sermon.
+10.15|κοινοω|Do not call it common
+=common, profane~Not fit for God.
+=unclean~A second word, ἀκάθαρτος, in 10:14.
+p:Peter thinks that the vision is about food until 10:28, when he sees it's about people.
+11.26|χριστιανος|Christians
+=Christians~A name given by outsiders, on the pattern of 'Caesar's men'.
+l:Used only three times in the New Testament: here, 26:28 and 1 Peter 4:16.
+12.4|πασχα|Easter?
+=Passover~What the word means.
+=Easter~The KJV, here only. A leftover from older English versions.
+12.15|αγγελος|It is his angel
+=his angel~A popular belief in a personal guardian who looks like you.
+p:They are praying for Peter's release, and don't believe it when he's at the door. The servant Rhoda is the only one who gets it right.
+13.9|παυλος|Saul, also called Paul
+=who is also Paul~Two names from the start.
+q:The saying 'Saul became Paul when he converted' isn't what Acts says. He kept both names, one Hebrew and one Roman, and Luke switches as the mission turns to Gentiles.
+13.48|τασσω|Appointed to eternal life
+=as many as were appointed~Usually read as appointed by God.
+=as many as were disposed~Taking the form as middle: they set themselves toward it.
+p:Verse 46 puts the refusal down to the hearers: 'you judge yourselves unworthy'. Luke sets both side by side.
+15.20|πνικτος|What is strangled
+=strangled~Meat with the blood still in it.
+q:Galatians 2 seems to tell of the same meeting and mentions no such rules, only 'remember the poor'. Whether these are the same meeting is one of the main puzzles in putting Acts and Paul together.
+15.39|παροξυσμος|A sharp disagreement
+=a sharp disagreement~Clear.
+l:It gives us 'paroxysm'.
+p:Two good men, one church, and they couldn't work together. Two missions came of it. 2 Timothy 4:11 suggests that it healed.
+16.12|κολωνια|A Roman colony
+=a colony~A Latin word in Greek letters.
+p:Philippi's first believers: a businesswoman, probably a slave girl, and a jailer.
+16.16|πυθων|A spirit of divination
+=a spirit of divination~The meaning.
+=a Python spirit~Literal, from the serpent of Delphi.
+p:She is owned by people who make money out of her illness. They're angry when she's free.
+17.18|σπερμολογος|This babbler
+=babbler~Usual.
+=seed-picker~Literally. A bird, and then someone who picks up scraps of ideas.
+q:They may have thought he was preaching two gods, 'Jesus' and 'Anastasis' (resurrection, a feminine word).
+17.22|δεισιδαιμων|Very religious, or superstitious?
+=very religious~Polite.
+=too superstitious~The KJV, and rather rude.
+l:Built on 'fear' and 'spirits'. It could be either, and Paul may have liked that.
+17.28|ποιητης|Some of your own poets
+=as some of your poets have said~The second line is from Aratus, a Greek poet from Paul's home region.
+p:He starts from their altar and their poets, and doesn't quote the Bible once.
+18.3|σκηνοποιος|Tentmakers
+=tentmakers~Standard.
+=leather-workers~Tents were often leather.
+p:Paul paid his own way. Priscilla, who worked beside him, is usually named before her husband, and in 18:26 they teach Apollos together.
+19.2|πνευμα|Did you receive the Spirit?
+=when you believed~At the time.
+=since you believed~The KJV, as if later.
+l:πιστεύσαντες is an aorist participle, which most often means 'when' or 'after'. Theology has been built on the difference.
+20.28|αιμα|God's own blood?
+=which he bought with his own blood~God's blood, a startling phrase.
+=which he bought with the blood of his Own~Equally possible Greek: his own Son.
+q:Manuscripts also differ between 'church of God' and 'church of the Lord'. There are two uncertainties in one verse.
+20.35|μακαριος|More blessed to give
+=it is more blessed to give than to receive~A saying of Jesus.
+q:It isn't in any of the four Gospels. It shows that more sayings were remembered than were written down there.
+21.9|προφητευω|Four daughters who prophesied
+=who prophesied~An ongoing gift.
+p:Luke mentions it as nothing unusual. It belongs in any talk about women speaking in church.
+23.8|αναστασις|No resurrection
+=resurrection~Denied by the Sadducees.
+p:Paul uses the split to break up the meeting. He could be sly.
+26.14|κεντρον|Kicking against the goads
+=goads~Pointed sticks for driving oxen.
+l:A Greek proverb, found in Euripides, though the voice is said to speak 'in the Hebrew language'.
+26.28|ολιγος|Almost persuaded?
+=in a short time you would persuade me to be a Christian?~Probably ironic.
+=almost thou persuadest me~The KJV, which sounds nearly converted.
+l:ἐν ὀλίγῳ is 'in a little', of time or effort.
+27.37|ψυχη|Two hundred and seventy-six souls
+=persons~The meaning.
+=souls~The word, and still used of ships in English.
+q:Sailors and historians have admired this chapter's detail about winds, soundings and gear. It's one of the best accounts of a sea voyage that we have from the ancient world.
+28.31|ακωλυτως|Without hindrance
+=unhindered~The last word of the book.
+q:And Paul's trial? Luke doesn't say. Either it had not happened yet, or he knew and thought the message mattered more than the man, or he meant to write more. Early tradition says that Paul was executed under Nero.
+!2.46~They ate together, daily, in homes, gladly.~Who could come round for something simple?
+!3.6~'I have no silver or gold, but what I have I give you.'~What do you have that isn't money?
+!4.36~A man called Joseph was so encouraging that they renamed him: Barnabas, son of encouragement.~What would people rename you?
+!6.3~A complaint about unfairness was heard, and the people affected were put in charge.~Whose complaint are you treating as a nuisance?
+!9.27~Everyone was afraid of Paul. Barnabas took him by the hand and vouched for him.~Who needs someone to vouch for them?
+!10.34~Peter changes his mind in public.~What did you once believe about a group of people that turned out wrong?
+!11.29~Each gave according to what they had, to people they'd never met.~What is a fair share for you?
+!17.11~They listened eagerly, and then checked it for themselves.~Do you do both?
+!20.35~Happiness tends to follow giving more than getting.~When did giving last make you glad?
+!27.33~In the worst of the storm he tells everyone to eat something.~What small sensible thing would help now?
+?How do Acts and Paul's letters fit together?~debated~They agree on a great deal, and clash on some points, chiefly how often Paul went to Jerusalem and what was settled there (compare Acts 9, 11 and 15 with Galatians 1-2). When they differ, most historians give more weight to Paul, who was writing about himself.~9.26,15.6
+?Are the speeches word for word?~debated~Probably not. Ancient historians gave the sense of what was said, or what suited the moment. Luke's speeches share his own style. They may still keep early material: some phrases sound older than Luke.~2.14,7.2,17.22
+?When was Paul in Corinth?~debated~This is the firmest date in his life. An inscription at Delphi places Gallio (18:12) as governor of Achaia in about AD 51-52. Most of Paul's timeline is counted forward and back from there.~18.12
