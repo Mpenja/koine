@@ -8,6 +8,8 @@ The whole New Testament in Greek, word by word, with English under every word an
 
 *Koine* (say "koy-NAY") means "common" or "shared". It's the everyday Greek that the New Testament was written in.
 
+**Install on an iPhone:** open https://mpenja.github.io/koine/ in Safari, tap Share, then Add to Home Screen. Open it once from there while you're online, and after that it works offline.
+
 ## Who it's for
 
 - **People learning Greek:** tap any word for its meaning, grammar and dictionary entry.
@@ -46,10 +48,12 @@ You need Python 3.8 or later, and Node. Nothing else has to be installed.
 | `notes/` | The notes, as plain text. Edit these |
 | `data/` | The Greek text, English versions and dictionary, ready to use |
 | `icons/` | The app icon |
-| `docs/` | The finished website and phone app. Made by the build |
+| `site/` | The finished website and phone app. Made by the build, not stored here |
 | `dist/` | Offline copies: one HTML file, and a zip. Made by the build, not stored here |
 | `tests/` | Browser tests (these need Playwright and Chrome) |
 | `tools/import/` | How `data/` was made. Only needed to start again from the original sources |
+
+Every push to `main` is rebuilt, tested and put online by GitHub Pages. If a note doesn't match its Greek word, or a test fails, the live app stays as it was.
 
 ### How a note is written
 

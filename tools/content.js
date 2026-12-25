@@ -20,7 +20,7 @@ const add=[["Forgive without being foolish",["Matthew 18 says to stop counting, 
 ["Watch what you say",["James compares the tongue to a rudder and a spark. Ephesians gives a test: does it build up, does it suit the moment, does it do some good?","**Try it.** For one day, say nothing about an absent person that you wouldn't say if they were there."],['JAS.3.6','EPH.4.29','TIT.3.2']],
 ["Notice who's missing",["The man at the gate, the traveller in the ditch, the widows left out of the food. Luke keeps pointing at people whom others step over.","**Try it.** Learn the name of someone you see every week and have never spoken to."],['LUK.10.34','LUK.14.13','ACT.6.3']],
 ["Keep going when you're tired",["'Do not grow weary in doing good' is written to people who had. Hebrews says to lay weights down, and Mark's Jesus tells tired people to go and rest.","**Try it.** Drop one good thing this month so that you can do another well."],['GAL.6.9','HEB.12.1','MRK.6.31']]];
-const all=(r,s)=>{const[b,...x]=r.split('.');if(!R.V[b]||!R.V[b][x.join('.')])console.log('BADREF',s,r)};
+const all=(r,s)=>{const[b,...x]=r.split('.');if(!R.V[b]||!R.V[b][x.join('.')]){console.log('BADREF',s,r);process.exitCode=1}};
 Q.forEach(x=>x[2].forEach(r=>all(r,x[0])));W.forEach(x=>all(x[0],x[1]));[...T,...add].forEach(x=>x[2].forEach(r=>all(r,x[0])));D.forEach(x=>x[3].forEach(r=>all(r,x[0])));X.LIFE.forEach(x=>all(x[0],'life'));
 const RG=require(ROOT+'/notes/revguide.js');RG.forEach(x=>x[1].forEach(b=>b.r&&b.r.forEach(r=>all(r,x[0]))));
 const o={B,REVG:RG,N:X.N,LIFE:X.LIFE,DOUBT:D,QUESTIONS:Q,STORY:story,CLAIMS:w.CLAIMS,WATCH:W,OLDV:w.OLDV,THEMES:[...T,...add]};

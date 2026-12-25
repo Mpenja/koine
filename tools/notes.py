@@ -46,3 +46,4 @@ for n in N:
     if len(n[4])<1:print('no rendering',n[0])
 b=[k for k,c in Counter((n[0],n[1]) for n in N).items() if c>1];print('same word',b)
 json.dump({'N':N,'LIFE':LIFE,'DOUBT':DOUBT,'INTRO':INTRO},open(ROOT+'/build/notes.json','w'),ensure_ascii=False)
+if bad or b:sys.exit('Fix the notes marked BAD, or the words with two notes')

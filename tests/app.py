@@ -1,7 +1,7 @@
 import os;ROOT=os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..'));os.makedirs(ROOT+'/build',exist_ok=True)
 from playwright.sync_api import sync_playwright as P
 import subprocess,time
-sv=subprocess.Popen(['python3','-m','http.server','8766','-d',ROOT+'/docs'],stderr=subprocess.DEVNULL,stdout=subprocess.DEVNULL);time.sleep(1)
+sv=subprocess.Popen(['python3','-m','http.server','8766','-d',ROOT+'/site'],stderr=subprocess.DEVNULL,stdout=subprocess.DEVNULL);time.sleep(1)
 with P() as p:
     b=p.chromium.launch(executable_path='/usr/bin/google-chrome',args=['--no-sandbox']);er=[];c=b.new_context(viewport={'width':390,'height':844});g=c.new_page();g.on('pageerror',lambda e:er.append(str(e)))
     U='http://localhost:8766/'
