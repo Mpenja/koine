@@ -9,10 +9,10 @@ pack=''.join(f'<script type="text/plain" id="p-{f[:-5]}">'+base64.b64encode(gzip
 s=s.replace('<!--PACK-->',pack).replace('<script src="content.js"></script>','<script>'+open(A+'content.js').read()+'</script>');assert 'script src="' not in s
 ic='data:image/png;base64,'+base64.b64encode(open(ROOT+'/icons/icon-192.png','rb').read()).decode();s=s.replace('<!--PWA-->',f'<link rel="icon" href="{ic}"><link rel="apple-touch-icon" href="{ic}">')
 open(D+'Koine-offline.html','w').write(s)
-shutil.copy(ROOT+'/icons/koine-180.png',P)   # a new name, so that iPhones don't reuse an older icon they've kept
+for n in('koine-180.png','icon-180.png'):shutil.copy(ROOT+'/icons/koine-180.png',P+n)   # the old name stays, because a page that a phone saved earlier still asks for it
 for n in(192,512):shutil.copy(ROOT+f'/icons/icon-{n}.png',f'{P}icon-{n}.png')
 shutil.copy(ROOT+'/icons/icon-mask.png',P)
-p=h.replace('<!--PWA-->','<link rel="icon" href="icon-192.png"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="koine-180.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="Koine">').replace('<!--SW-->',"<script>if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js').then(()=>navigator.serviceWorker.ready).then(()=>offlineReady())</script>")
+p=h.replace('<!--PWA-->','<link rel="icon" href="icon-192.png"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" sizes="180x180" href="koine-180.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="Koine">').replace('<!--SW-->',"<script>if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js').then(()=>navigator.serviceWorker.ready).then(()=>offlineReady())</script>")
 open(P+'index.html','w').write(p)
 fs=['content.js']+sorted(f for f in os.listdir(A) if f.endswith('.woff2'))
 for f in fs+['GentiumBookPlus-OFL.txt']:shutil.copy(A+f,P)

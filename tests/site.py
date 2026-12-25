@@ -17,7 +17,7 @@ with sync_playwright() as p:
     small='''async u=>{const i=new Image();i.src=u;await i.decode();const c=document.createElement('canvas');c.width=c.height=16;const x=c.getContext('2d');x.imageSmoothingQuality='high';x.drawImage(i,0,0,16,16);return[...x.getImageData(0,0,16,16).data]}'''
     import base64;pic=lambda f:g.evaluate(small,'data:image/png;base64,'+base64.b64encode(open(f,'rb').read()).decode())
     want=pic(ROOT+'/icons/icon-1024.png')
-    for f in(g.get_attribute('link[rel=apple-touch-icon]','href'),'icon-192.png','icon-512.png'):
+    for f in(g.get_attribute('link[rel=apple-touch-icon]','href'),'icon-180.png','icon-192.png','icon-512.png'):
         d=sum(abs(x-y) for x,y in zip(pic(ROOT+'/site/'+f),want))/len(want);assert d<12,(f,'is a different icon',d)
     g.evaluate('navigator.serviceWorker.ready.then(()=>1)');g.wait_for_function('navigator.serviceWorker.controller')
     g.goto(U+'#john-1');g.click('.vn[data-r="JHN.1.5"]');g.fill('#my','kept');g.wait_for_timeout(900)
