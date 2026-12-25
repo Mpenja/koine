@@ -219,7 +219,6 @@ l:Aramaic, written in Greek letters without a break. Greek-speaking churches kep
 !13.4~Patient, kind, not jealous, not boastful, not rude. It's a list for a Tuesday.~Which is the one you find hardest?
 !13.11~Growing up means putting some things down.~What have you outgrown?
 !15.33~Company shapes character.~Who brings out your best?
-?How many letters did Paul write to Corinth?~firm~At least four. 5:9 mentions an earlier letter, now lost, and 2 Corinthians 2:4 speaks of a painful one, also lost unless part of it survives in 2 Corinthians 10-13.~5.9
 @2CO
 #who~firm~Paul, with Timothy.
 #when~firm~About AD 55-57, a year or so after 1 Corinthians.
