@@ -1,0 +1,447 @@
+@MAT
+#who~debated~The book never names its author. By the second century it was credited to Matthew the tax collector. Many scholars doubt that, mainly because it seems to use Mark's Greek account, which an eyewitness wouldn't need. Defenders of the tradition reply that an apostle could still have valued Mark.
+#when~debated~Usually placed about AD 80-90. Some argue for before AD 70.
+#greek~Fairly clear, a little smoother than Mark. Good for a second book.
+#read~Jesus as Israel's teacher and king, with five long blocks of teaching. Watch for 'this happened to fulfil'.
+1.1|γενεσις|A book of beginnings
+=the book of the genealogy~What the list that follows is.
+=the book of the origin~γένεσις is also the Greek title of Genesis, so a new Genesis may be hinted at.
+l:Four genitives in a row: of the genealogy, of Jesus, Christ, son of David. Genitives often stack like this.
+p:Five women appear in this list of men: Tamar, Rahab, Ruth, Bathsheba ('Uriah's wife') and Mary. Each had an unusual story. The family tree isn't tidied up.
+q:Matthew's list and Luke's (Luke 3:23-38) differ widely after David, even on Joseph's father. Explanations include one line for Mary and legal adoption, but none is certain. Matthew also skips some kings to get three sets of fourteen.
+1.19|δικαιος|Righteous, and quiet about it
+=a righteous man, and unwilling to shame her~He keeps the law and is also merciful.
+=a righteous man, yet unwilling to shame her~His righteousness and his mercy pull apart.
+l:Two participles, ὤν and θέλων, hang on one subject. Greek leaves you to decide whether they mean 'because' or 'although'.
+p:Joseph never says a word in the Gospels. What we know of him is what he did.
+1.23|παρθενος|Virgin, or young woman?
+=virgin~The normal sense of παρθένος, and what Matthew means (see 1:18 and 1:25).
+=young woman~The sense of the Hebrew word ʿalmah in Isaiah 7:14, which Matthew quotes from the Greek version.
+l:Matthew quotes the Septuagint, the Greek Old Testament made before Christ. New Testament quotations often follow it where it differs from the Hebrew.
+q:In Isaiah the sign was for King Ahaz in his own day. Matthew reads it as reaching further. Whether that is insight or misuse is an old argument between Jewish and Christian readers, and it's fair to see both sides.
+2.1|μαγος|Who were the magi?
+=wise men~Traditional and respectful.
+=magi, astrologers~Closer to the word, which was used of Persian priests and star-watchers, and sometimes of magicians (Acts 13:6).
+l:μάγοι is plural. The Greek never says how many there were, or that they were kings.
+p:The first to come looking are foreigners with an unapproved method. The experts in Jerusalem know the verse and stay at home.
+2.2|ανατολη|In the east, or at its rising?
+=we saw his star in the east~Traditional.
+=we saw his star when it rose~The singular often means a star's rising.
+q:Comets, planets meeting and a miracle have all been proposed for the star. None fits everything. No source outside Matthew mentions it, or the killing at Bethlehem, though Herod's cruelty is well recorded.
+3.2|μετανοεω|Repent, or rethink?
+=repent~Traditional. It can sound like only feeling sorry.
+=change your mind, turn round~Closer to the word, and to the Hebrew idea of turning back.
+l:μετά + νοῦς, mind. Present imperative: make it your way of life.
+p:Jesus opens with the same sentence in 4:17. It's an invitation because something good has come near.
+3.15|δικαιοσυνη|To fulfil all righteousness
+=righteousness~The Bible word: what is right before God.
+=justice~The same word in ordinary Greek.
+q:Early Christians found it awkward that Jesus came for a baptism of repentance, and John's protest here shows it. For that reason many historians count his baptism among the surest facts of his life.
+4.1|πειραζω|Tempted, or tested?
+=tempted~Enticed to do wrong.
+=tested~Tried, to see what is there. Israel's forty years in the desert are in view (Deuteronomy 8:2).
+l:One verb covers both senses. Context decides, as it does in 6:13 and James 1.
+4.4|ανθρωπος|Man does not live on bread alone
+=man~The older English generic.
+=a person, people~What ἄνθρωπος means. It isn't the word for a male, which is ἀνήρ.
+5.3|μακαριος|Blessed, or happy?
+=blessed~Suggests God's favour. The common choice.
+=happy~The ordinary Greek sense, but light for people who mourn.
+=how fortunate~Congratulates people nobody would think to congratulate.
+l:There's no verb in these lines: 'Blessed the poor in spirit'. English supplies 'are'.
+p:These are announcements before they are advice. Nobody is told to go and be poor.
+q:Luke 6:20 has simply 'you who are poor'. Either Jesus said it both ways or one writer interpreted it.
+5.5|πραυς|The meek
+=meek~Traditional. Today it sounds weak.
+=gentle~Closer: strength that doesn't push.
+=humble~The sense in Psalm 37:11, which this quotes.
+p:Popular talk of a trained warhorse goes further than the evidence. The psalm gives the better picture: people who don't grab, and end up with the land.
+5.17|πληροω|Abolish, or fulfil?
+=to fulfil~Bring to its goal, or fill full of meaning.
+=to carry out~To do what it says.
+p:The six 'you have heard... but I say' passages that follow show what filling the law full looks like.
+5.22|ρακα|Raca
+=Raca~The Aramaic insult, left as it is.
+=you idiot~What it amounts to: 'empty-head'.
+l:The next insult, μωρέ, gives us 'moron'. γέεννα, translated hell, is the Valley of Hinnom outside Jerusalem.
+p:Contempt is where harm starts, long before a blow.
+5.22|εικη|Angry 'without a cause'?
+=angry with his brother~The oldest manuscripts.
+=angry with his brother without a cause~The KJV and later manuscripts, which add εἰκῆ.
+q:A softening. It's easy to see why a scribe would add 'without a cause', and hard to see why one would remove it. Turn on 'later words' to see it in Greek.
+5.32|πορνεια|The exception
+=sexual immorality~Broad, as the word is.
+=adultery~Narrower. Greek has another word for that, μοιχεία, used in this same verse.
+=unlawful marriage~Some Catholic versions, taking it as a union the law forbade.
+p:Handle this gently, because there are divorced people in every room. Mark 10 and Luke 16 have no exception, and churches differ in good faith.
+5.39|πονηρος|Do not resist whom?
+=an evil person~Masculine.
+=evil~Neuter.
+l:ἀνθίστημι often has a military sense, to stand against in force. Some therefore read 'do not fight back violently'.
+p:It has never meant that someone must stay within reach of an abuser. Say so when you preach it. The examples are of refusing to hit back while keeping your dignity.
+5.48|τελειος|Perfect
+=perfect~Traditional, and crushing if it means flawless.
+=complete, whole~From τέλος, goal: grown up, all there.
+p:The context is love for enemies. 'Be whole-hearted in love, as God is.' Luke 6:36 has 'merciful'.
+6.11|επιουσιος|Daily bread
+=daily~Traditional, a best guess.
+=for tomorrow~From a phrase for 'the coming day'.
+=necessary for existence~From οὐσία, being.
+l:The word is almost unknown outside this prayer. Origen, a native Greek speaker of the third century, thought the Gospel writers had made it up.
+q:The most repeated prayer in the world has a word in it that nobody can define with confidence. Honest translators say so.
+6.12|οφειλημα|Debts, sins or trespasses?
+=debts~The literal word.
+=sins~Luke's word (Luke 11:4).
+=trespasses~From Tyndale, through the Book of Common Prayer.
+l:In Aramaic one word meant both debt and sin.
+6.13|πονηρος|Evil, or the evil one?
+=from evil~The KJV and tradition.
+=from the evil one~Many modern versions.
+q:'For yours is the kingdom, the power and the glory' isn't in the oldest manuscripts. It was probably added from use in worship. It's still a fine way to end the prayer.
+6.22|απλους|A 'single' eye
+=healthy~Common today.
+=single, undivided~The basic sense.
+=generous~In Jewish idiom a 'good eye' is generous and an 'evil eye' is stingy, which suits the sayings on money around it.
+6.24|μαμωνας|Mammon
+=money~Plain.
+=Mammon~Keeps the Aramaic word, which is treated here like a rival god.
+6.25|μεριμναω|Do not be anxious
+=do not be anxious~The usual choice.
+=take no thought~The KJV. In 1611 'thought' could mean worry.
+=stop worrying~μή with the present imperative can mean 'stop doing'.
+p:Don't use this to scold people who live with an anxiety disorder. It speaks to people scrambling for food and clothes, and points them to birds.
+7.1|κρινω|Judge not
+=do not judge~Standard.
+=do not condemn~The sharper sense, which fits what follows.
+p:It isn't a ban on discernment: 7:6 and 7:15 require some. It is a ban on judging with a plank in your eye.
+7.7|αιτεω|Keep asking
+=ask~Simple.
+=keep asking, keep seeking, keep knocking~Brings out the three present imperatives.
+q:Everyone has asked and not received. Even Jesus did, in 26:39. It's honest to hold this verse together with that one.
+7.13|στενος|The narrow gate
+=narrow~Tight, not wide.
+l:In 7:14 the way is τεθλιμμένη, 'squeezed', from the same root as θλῖψις, trouble.
+8.3|καθαριζω|He touched him first
+=be cleansed~Skin disease made people ritually unclean, and so cut off.
+l:λέπρα covered many skin conditions, not only what we call leprosy.
+p:He could have healed at a distance, as he does in 8:13. He touches a man nobody had touched.
+8.6|παις|Servant, or son?
+=servant~Luke's parallel has δοῦλος, slave.
+=son, child~The word can mean this too, and John 4:46 has a similar story about a son.
+8.20|υιος|Son of Man
+=the Son of Man~Keeps the phrase.
+=a human being~The plain sense of the Aramaic behind it.
+l:Odd Greek: 'the son of the man'. It copies a Semitic idiom.
+q:Did he mean simply 'a man like me', or the figure who comes with the clouds in Daniel 7:13? Both, many think, and he may have liked the ambiguity.
+9.13|ελεος|Mercy, not sacrifice
+=mercy~The usual word.
+=steadfast love~The Hebrew behind it, ḥesed, in Hosea 6:6.
+p:He sends experts off to 'go and learn' a verse they already know by heart.
+9.36|σπλαγχνιζω|Moved with compassion
+=he had compassion~Standard.
+=he was moved in his guts~From σπλάγχνα, the inner organs.
+l:In the New Testament it's used only of Jesus or of people in his parables.
+10.4|κανανιτης|Simon the 'Canaanite'
+=the Zealot~What the Aramaic word means, as Luke 6:15 makes clear.
+=the Canaanite~The KJV, a misunderstanding of the sound.
+p:A man with that nickname and a tax collector were in the same twelve.
+10.28|ψυχη|Soul and body
+=soul~Usual here.
+=life, self~The word is wider than our 'soul'.
+q:'Destroy' in hell: does it mean end or torment? Christians have held both, and also the hope that all are finally restored. The word ἀπόλλυμι by itself doesn't decide.
+10.34|μαχαιρα|Not peace but a sword
+=a sword~Literal words, a figurative sense.
+p:Luke 12:51 has 'division'. The next verses are about families splitting over him. In 26:52 he forbids the real sword.
+11.12|βιαζω|The violent take it by force
+=the kingdom suffers violence~Passive: it is attacked.
+=the kingdom advances forcefully~Middle: it pushes forward.
+l:The middle and passive forms look the same here. That's the whole problem.
+q:One of the hardest sayings in Matthew. Translations say nearly opposite things, and good ones have a footnote.
+11.29|ζυγος|My yoke
+=yoke~A wooden beam for two animals, and a common image for a teacher's instruction.
+l:χρηστός in 11:30, 'easy', really means good, kind, or well-fitting.
+12.31|βλασφημια|The unforgivable sin
+=blasphemy against the Spirit~Standard.
+=slander against the Spirit~What the word means in ordinary Greek.
+p:Many tender people have been terrified by this. In context it's calling plain good evil, on purpose. Those who worry about having done it show that they haven't hardened.
+12.40|κητος|The whale
+=great fish, sea monster~What the word means.
+=whale~The KJV.
+q:'Three days and three nights' doesn't fit Friday to Sunday by our counting. Jewish counting treated part of a day as a day; some still see a loose end.
+13.11|μυστηριον|Mysteries
+=secrets~Things now being told.
+=mysteries~Traditional. In English it suggests a puzzle.
+l:In the New Testament a μυστήριον is usually something once hidden and now made known.
+13.25|ζιζανιον|Tares
+=weeds~Clear.
+=darnel~The likely plant, which looks like wheat until it ripens.
+p:That is why they wait. Pulling early does harm.
+13.55|αδελφος|His brothers
+=brothers~The normal meaning.
+=close relatives~How Catholic tradition reads it.
+=step-brothers~An old Eastern view: Joseph's children by an earlier marriage.
+q:Sisters are mentioned too. The word usually means full siblings, but it can stretch, and the traditions about Mary are very old. The text alone won't end that argument.
+14.26|φαντασμα|A ghost
+=a ghost~Clear.
+=an apparition~Closer to the root, 'something that appears'.
+p:They were more frightened by the help than by the storm.
+15.27|κυναριον|Dogs under the table
+=dogs~Plain, and harsh.
+=little dogs, house dogs~The form is a diminutive, though diminutives had often lost their force.
+p:She turns the insult into an argument and wins. She's the only person in Matthew to do that to Jesus.
+q:It is an uncomfortable scene. Some see a test, some a proverb said with a smile, and some a real change of mind. The text gives no tone of voice.
+16.18|πετρα|This rock
+=on this rock~Standard.
+l:Πέτρος (his name) and πέτρα (bedrock) differ in gender. In Aramaic both would be Kepha, so the difference may only be grammar.
+p:Is the rock Peter, his confession, or Christ? Catholics and Protestants have divided here. Many scholars on both sides now accept that Peter himself is meant, and disagree about what follows from that.
+q:'Church' (ἐκκλησία, assembly) appears in only two verses of the Gospels, here and in 18:17. Some doubt that Jesus used the word; others point to its Old Testament use for Israel gathered.
+16.25|ψυχη|Lose your life to find it
+=life~Usual.
+=self, soul~Also possible; 16:26 is often translated 'soul'.
+17.2|μεταμορφοω|Transfigured
+=transfigured~From the Latin.
+=changed in form~The word behind 'metamorphosis'. Paul uses it of believers in Romans 12:2.
+17.21|νηστεια|A missing verse
+=(omitted or footnoted)~Not in the oldest manuscripts, and probably copied from Mark 9:29.
+q:The gap in numbering in modern Bibles is the scar of a correction made in the open. Verses 18:11 and 23:14 are similar.
+18.17|εθνικος|As a Gentile and a tax collector
+=treat him as an outsider~The plain sense.
+p:Then look at how Jesus treated Gentiles and tax collectors, one of whom this Gospel is named after.
+18.22|εβδομηκοντακις|Seventy times seven?
+=seventy-seven times~The likely sense, reversing Lamech's boast in Genesis 4:24.
+=seventy times seven~The KJV. Literal arithmetic: 490.
+p:Forgiveness isn't the same as trust, or as going back into danger. The number means 'stop counting'.
+19.9|μοιχαω|Divorce and remarriage
+=commits adultery~Standard.
+p:The question put to him was about men dismissing wives 'for any cause'. In that world the rule protected women who could be put out of the house.
+19.12|ευνουχος|Eunuchs for the kingdom
+=eunuchs~Literal.
+=those who renounce marriage~An interpretation.
+q:It's a startling picture to choose. Jesus grants that not everyone fits the pattern of marriage, and treats that with respect.
+19.24|καμηλος|A camel through a needle
+=a camel~What nearly all manuscripts have.
+=a rope~κάμιλος, a one-letter difference in a few late copies.
+q:The story of a small Jerusalem gate called 'the Needle's Eye' has no early evidence. It turns up many centuries later. The saying is meant to be impossible; read 19:26.
+20.15|οφθαλμος|Is your eye evil?
+=are you envious because I am generous?~The meaning.
+=is thine eye evil, because I am good?~The KJV. Literal. See 6:22.
+p:The late workers aren't lazy. They say, 'No one has hired us.'
+20.28|λυτρον|A ransom for many
+=ransom~The price of freeing a slave or prisoner.
+l:ἀντί, 'in place of'. 'Many' in Semitic idiom can mean 'all the many', not 'only some'.
+21.7|επανω|Two donkeys?
+=he sat on them~On the cloaks, or on the animals?
+q:Mark and Luke have one animal. Matthew has two, and quotes Zechariah 9:9, where Hebrew poetry says the same thing twice. Some think he misread the poetry; others that he knew of a mother and a foal.
+22.14|κλητος|Many called, few chosen
+=called... chosen~κλητοί and ἐκλεκτοί, which rhyme.
+=invited~The sense in the parable.
+22.21|αποδιδωμι|Give back to Caesar
+=render~The KJV.
+=give back~Closer: ἀπό + give. It's a coin with his face on it.
+p:And what has God's image on it? He doesn't say. He lets them work it out.
+22.37|διανοια|Heart, soul and mind
+=mind~Understanding.
+l:Deuteronomy 6:5 has heart, soul and strength. The Gospels vary the list. Loving God includes thinking.
+23.5|φυλακτηριον|Phylacteries
+=phylacteries~Small boxes holding Scripture, worn in prayer. Jews today call them tefillin.
+p:Read this chapter as a prophet arguing with his own people's leaders, not as a description of Jews or Judaism. It has been badly misused. Try it as a warning to clergy.
+24.3|παρουσια|Coming
+=coming~Usual.
+=presence, arrival~Also used for the state visit of a king.
+24.34|γενεα|This generation
+=this generation~The normal sense: people then alive.
+=this people, or race~Proposed to ease the difficulty.
+q:A real problem. If 'all these things' includes the end of the world, it didn't happen. If it means the fall of Jerusalem in AD 70, it did, within forty years. Many readers think that two events are woven together here.
+24.36|υιος|Nor the Son
+=nor the Son~In the earliest manuscripts here, and secure in Mark 13:32.
+=(left out)~In the KJV and later copies.
+q:Scribes were uneasy that Jesus says he doesn't know something. That he says it is a point in favour of its being genuine. It should also quiet anyone who sets a date.
+25.15|ταλαντον|Talents
+=talents~A weight of silver, about twenty years' wages for a labourer.
+=bags of gold~A modern paraphrase.
+l:Our word 'talent', for ability, comes from this parable.
+25.40|ελαχιστος|The least of these
+=the least of these my brothers~Literal.
+q:Are 'my brothers' any people in need, or needy disciples? The wider reading is common in preaching; many scholars favour the narrower one. Few would say that it's safe to ignore either group.
+25.46|αιωνιος|Eternal punishment
+=eternal punishment~Traditional.
+=the punishment of the age to come~From αἰών, age.
+q:The same adjective describes the life and the punishment. Some say both must therefore last equally. Others say the word is about the coming age, or the result, more than about length. Christians have disagreed on this since early times.
+26.15|αργυριον|Thirty pieces of silver
+=thirty silver coins~The price of a slave gored by an ox (Exodus 21:32).
+26.26|ειμι|This is my body
+=this is my body~Standard.
+=this means my body~An interpretation.
+l:Aramaic would probably have had no verb here at all.
+p:Whole churches divided over this small word. Say what yours teaches, and be generous.
+26.39|ποτηριον|This cup
+=cup~An Old Testament image for what God gives you to go through, often suffering.
+p:He prays the prayer that isn't granted. That is company for anyone who has prayed it too.
+27.5|απαγχω|The death of Judas
+=hanged himself~Standard.
+q:Acts 1:18 gives a different account of his death, and of who bought the field. Attempts to combine them exist, but they feel forced to many. If this passage touches something in you, please talk to someone today. Nobody should carry that alone.
+27.25|αιμα|His blood be on us
+=his blood be on us and on our children~Literal.
+p:These words have been used as an excuse to persecute Jews, which is a horror and a misreading. A crowd in one courtyard didn't speak for a people. Jesus, and nearly everyone who loved him, was Jewish.
+27.46|ηλι|My God, my God
+=Eli, Eli~Close to Hebrew.
+l:Mark 15:34 has Eloi, closer to Aramaic. It's the first line of Psalm 22.
+p:The psalm ends in trust, but he quotes the beginning. Don't rush past it.
+27.52|κοιμαω|The bodies of the saints
+=who had fallen asleep~The Greek picture for having died.
+q:No other source mentions this, and even some conservative scholars wonder if it's meant as symbolic language. It's a fair place to ask what kind of writing you're reading.
+28.17|δισταζω|But some doubted
+=but some doubted~Standard.
+=but they hesitated~Possibly all of them, worship and doubt together.
+l:The verb is used only here and in 14:31, of Peter sinking.
+q:At the high point of the Gospel, with Jesus standing there, doubt is reported plainly. And they are the ones who are sent.
+28.19|μαθητευω|Make disciples
+=make disciples~The one main command in the sentence.
+=teach all nations~The KJV.
+l:'Going', 'baptising' and 'teaching' are participles that hang on 'make disciples'.
+!5.4~Grief is treated here as something to be met with comfort, not a weakness to get over.~Who is mourning near you?
+!5.9~Making peace is work. It isn't the same as keeping quiet.~Which quarrel could you help to mend, not just avoid?
+!5.24~He puts mending a relationship ahead of a religious duty.~Is there a call you should make before anything else today?
+!5.44~Loving an enemy doesn't mean liking them or letting them hurt you. It means wanting their good.~What good could you honestly wish for someone you can't stand?
+!6.3~Help that needs an audience is partly for the audience.~What could you give this week that nobody will hear about?
+!6.34~One day's trouble at a time is as much as most of us can carry.~What belongs to tomorrow, and can wait there?
+!7.3~It is easier to see faults in others when they're a lot like ours.~What annoys you in others that you also do?
+!7.12~A rule almost every culture has found in some form.~How would you want to be told the thing you're about to say?
+!7.24~The difference between the two houses can't be seen until the storm.~What are you building that will hold in bad weather?
+!11.28~Rest is offered to the worn out, with no blame attached.~What load could you put down, even for a day?
+!18.12~Ninety-nine are safe, and he still goes.~Who has gone quiet lately?
+!20.26~Greatness is measured by use to other people.~Who is better off because of the power you have?
+!25.35~Food, water, welcome, clothes, care, a visit. Nothing on the list needs special talent.~Which of the six could you do this week?
+?Did Herod kill the children of Bethlehem?~debated~Only Matthew reports it. Josephus, who lists many of Herod's crimes, doesn't mention it. Some conclude that it's modelled on Pharaoh and Moses. Others answer that a small village would have lost perhaps a dozen or so infants, and that this might easily have gone unrecorded.~2.16
+?When was Jesus born?~debated~Matthew places it under Herod the Great, who is usually said to have died in 4 BC. So 'BC/AD' is off by some years, the result of a sixth-century calculation. The day isn't given anywhere in the Bible; 25 December is first recorded in the fourth century.~2.1
+@MRK
+#who~debated~Anonymous. Papias, early in the second century, says that Mark wrote down Peter's memories, 'accurately, though not in order'. Some accept that and some don't.
+#when~debated~Usually about AD 65-75, and most think that it's the earliest Gospel.
+#greek~Short sentences joined with 'and', and a lot of 'immediately'. The best place to start reading Greek after John.
+#read~Fast and rough, with disciples who keep missing the point. It asks 'who is this?' and lets you answer.
+1.1|ευαγγελιον|Good news
+=gospel~From Old English 'good news'.
+=good news~What the word means.
+l:εὖ + ἄγγελος. The word was also used for announcements about the emperor.
+q:'Son of God' is missing from a few early copies, including Sinaiticus as first written. Most editions keep it, sometimes in brackets. The centurion says it in 15:39 either way.
+1.12|εκβαλλω|Drove him out
+=sent him out~Milder.
+=drove him out~The verb used for casting out demons. Matthew and Luke chose softer words.
+1.41|σπλαγχνιζω|Compassion, or anger?
+=moved with compassion~Nearly all manuscripts.
+=being angry~ὀργισθείς, in one Greek manuscript and some Latin ones. The SBL edition prints it.
+q:Would a scribe change compassion into anger? It seems less likely than the reverse, which is why some editors prefer 'angry'. Angry at the disease, or at the man's 'if you want to'? Matthew and Luke leave the feeling out altogether.
+2.17|αμαρτωλος|Not the righteous but sinners
+=sinners~A label for people whose way of life put them outside.
+p:He says it at a dinner party, as a guest.
+2.26|αβιαθαρ|In the days of Abiathar
+=when Abiathar was high priest~The natural sense.
+=in the passage about Abiathar~Possible, compare 12:26.
+q:In 1 Samuel 21 the priest is Ahimelech, Abiathar's father. Matthew and Luke leave the name out. It looks like a slip, and for some readers this small verse was where their hard questions began. For others it changes nothing important.
+3.21|εξιστημι|Out of his mind
+=he is out of his mind~Plain.
+=he is beside himself~Literal: 'he stands outside'.
+q:His own family thinks he has gone mad. Nobody invents that about a hero, which is why historians trust it.
+4.12|ινα|So that they may not see
+=so that they may see but not perceive~ἵνα as purpose.
+=with the result that~ἵνα as result.
+q:Did he tell parables to hide things? Matthew 13:13 has 'because', which is softer. Mark's line quotes Isaiah 6, where a prophet is told in advance that he'll be ignored.
+4.38|προσκεφαλαιον|On the cushion
+=on the cushion~The definite article suggests a particular one, part of the boat.
+p:A detail that adds nothing to the meaning. The other two Gospels drop it.
+5.9|λεγιων|Legion
+=Legion~A Latin word for a Roman army unit of up to six thousand men.
+p:The people see the man clothed and in his right mind, and are afraid. Healing can upset a place that has got used to the problem.
+q:Gerasa is some thirty miles from the lake, and copies vary between Gerasenes, Gadarenes and Gergesenes. Someone, early on, noticed the geography.
+5.34|σωζω|Your faith has saved you
+=made you well~The immediate sense.
+=saved you~The same verb. It covers rescue, healing and salvation.
+p:He calls her 'daughter'. She had hoped to go unnoticed.
+5.41|ταλιθα|Talitha koum
+=little girl, get up~Mark's own translation.
+l:Mark keeps several Aramaic phrases: 7:11, 7:34, 14:36, 15:34. They're as near as we get to the sound of his voice.
+6.3|τεκτων|The carpenter
+=carpenter~Traditional.
+=builder, craftsman~The word covers wood, and sometimes stone.
+q:'Son of Mary' was unusual, since a man was normally named by his father. It may hint at gossip about his birth, or simply that Joseph had died.
+6.5|δυναμαι|He could not
+=he could do no mighty work there~Literal.
+q:Matthew 13:58 changes 'could not' to 'did not'. Mark is often the blunter one, and that is one reason to think he wrote first.
+7.11|κορβαν|Corban
+=Corban, that is, devoted to God~A vow that put property out of reach.
+p:A religious reason for not looking after your parents. He has no patience with it.
+7.19|καθαριζω|All foods clean
+=thus he declared all foods clean~Taken as Mark's comment.
+=purging all meats~The KJV, taking it with the drain.
+l:The participle καθαρίζων is masculine, so it goes back to 'he says' in 7:18. The KJV follows a neuter form.
+q:If Jesus had settled this clearly, why did the first Christians argue over food for years (Acts 10, Galatians 2)? Mark may be drawing out a meaning they saw only later.
+8.24|δενδρον|People like trees, walking
+=I see people, but they look like trees~Standard.
+p:The only healing that takes two tries. It comes just before the disciples half-see who Jesus is.
+8.29|χριστος|You are the Christ
+=the Christ~From the Greek, 'anointed'.
+=the Messiah~From the Hebrew, with the same meaning.
+l:It's a title before it's a name.
+9.24|απιστια|Help my unbelief
+=I believe; help my unbelief~Standard.
+p:One of the most honest prayers in the Bible, and it was answered.
+q:If this is all you can say, this man said it, and it was enough.
+9.49|πυρ|Salted with fire
+=everyone will be salted with fire~Literal.
+q:Nobody is sure what this means. Copyists tried to explain it too, and that produced the longer verse in the KJV.
+10.18|αγαθος|Why do you call me good?
+=no one is good except God alone~Standard.
+q:Matthew 19:17 rewords it to 'why do you ask me about what is good?', which avoids the awkwardness. Some hear a denial and some a nudge: think about what you just said.
+10.45|λυτρον|To give his life as a ransom
+=a ransom for many~Standard.
+p:Often called the key verse of Mark. It comes right after two friends have asked for the best seats.
+11.13|καιρος|Not the season for figs
+=it was not the season for figs~Standard.
+q:Then why curse it? The odd remark is probably the clue. The fig tree is wrapped around the temple scene, and it's a picture of the temple: all leaves.
+12.41|γαζοφυλακιον|The widow's gift
+=treasury~Probably collection chests in the court.
+p:Just before this he condemns men who 'devour widows' houses' (12:40). The scene may be as much a protest as an example. Be careful about asking the poor for their last coin.
+12.42|λεπτον|Two mites
+=two small copper coins~The lepton, the smallest coin in use.
+=mites~The KJV.
+l:Mark explains it with a Roman word, κοδράντης, a quadrans. Many take that as a sign of readers in the West.
+13.14|βδελυγμα|The abomination of desolation
+=the desolating sacrilege~From Daniel, where it's a pagan altar in the temple.
+l:'Let the reader understand' is a wink from the writer to you.
+13.32|υιος|Not even the Son
+=nor the Son, but only the Father~Standard.
+p:If he didn't know, nobody selling a timetable does.
+14.36|αββα|Abba
+=Abba, Father~The Aramaic word, and then the Greek.
+l:It was once taught that Abba means 'Daddy'. Later study showed that adults used it too. 'Father', said with closeness, is nearer.
+14.51|νεανισκος|The young man who ran away naked
+=a young man~Standard.
+q:Nobody knows who he was or why it's here. Some guess Mark himself. It's an odd thing to include unless somebody remembered it.
+14.62|ειμι|I am
+=I am~The clearest answer in any Gospel.
+l:Compare Matthew 26:64, 'you have said so'.
+15.34|εγκαταλειπω|Forsaken
+=forsaken~Traditional.
+=abandoned~Plainer.
+p:The only words from the cross in Mark. He doesn't soften them.
+15.39|υιος|The Son of God
+=the Son of God~A definite sense without the article is possible, as in John 1:1.
+=a son of God~What a Roman might have meant.
+p:The first person in Mark to say it and mean it is the man in charge of the execution.
+16.8|φοβεω|For they were afraid
+=for they were afraid~The last words in the oldest manuscripts.
+l:The final word is γάρ, 'for'. It's a very unusual way to end a book.
+q:Verses 9-20 are missing from Sinaiticus and Vaticanus, differ in style, and look like a later summary of the other Gospels. Whether Mark meant to stop here, or his ending was lost, nobody knows.
+16.18|οφις|Snakes and poison
+=they will pick up snakes~From the longer ending.
+p:Please don't. People have died from acting on this verse, and it almost certainly isn't part of Mark's original book.
+!1.35~After a hectic day he gets up early and goes somewhere quiet.~Where do you go to be alone, and when did you last go?
+!2.4~Four friends, a hole in a roof, and one person who couldn't have got there alone.~Who carries you, and whom do you carry?
+!2.27~Rest was made for people, and not people for rules about rest.~Do your rules still help the people they were made for?
+!4.28~The seed grows while the farmer is asleep.~What could you stop checking on?
+!6.31~'Come away and rest a while' is said to people doing good work.~Would you give yourself the advice you'd give a friend?
+!9.35~To be first, go last.~Where could you let someone else go ahead of you?
+!10.51~'What do you want me to do for you?' He asks, though it looks obvious.~When did you last ask someone that, and wait?
+!14.6~'Leave her alone. Why are you bothering her?' He defends her in front of everyone.~Whom could you speak up for?
+?How did Mark end?~debated~The oldest copies stop at 16:8, with frightened women saying nothing. There's a short ending and a long one, and both are later. Either Mark chose silence or a page was lost very early.~16.8,16.9
+?Which Gospel came first?~debated~Most scholars say Mark, because Matthew and Luke follow his order and smooth his Greek. They also share sayings that aren't in Mark, which many trace to a lost source called Q. No copy of Q has ever been found, and some scholars think it never existed.~1.1

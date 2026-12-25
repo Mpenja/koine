@@ -1,0 +1,554 @@
+@1TH
+#who~firm~Paul, with Silvanus and Timothy.
+#when~firm~About AD 50-51, from Corinth. Probably the oldest book in the New Testament.
+#greek~One of Paul's easier letters. A good first letter to read.
+#read~A young church, some deaths, and a worry: have those who died missed out?
+1.10|ρυομαι|Rescues us
+=who rescues us~Present participle.
+q:Written about twenty years after the crucifixion. Resurrection, 'Son', and the expected return from heaven are all here already, so none of them is a late invention.
+2.7|νηπιος|Gentle, or infants?
+=we were gentle among you~ἤπιοι.
+=we became infants among you~νήπιοι, in the oldest copies.
+l:The word before ends in ν, so one ν was either doubled or dropped by accident.
+p:Then he compares himself to a nursing mother. Paul, of all people.
+2.14|ιουδαιος|A bitter paragraph
+=the Jews who killed the Lord Jesus~A comma after 'Jews' would make it all Jews; without it, only those who did so.
+q:Some scholars think that 2:14-16 was added later, since it's so unlike Romans 9-11. No manuscript lacks it. The harm it has done is real. Rome carried out the crucifixion.
+4.4|σκευος|Control his own 'vessel'
+=his own body~One view.
+=take a wife~The other.
+l:σκεῦος is a pot or tool. The meaning here is a guess.
+4.13|κοιμαω|Those who have fallen asleep
+=who have fallen asleep~A gentle way to say 'died'.
+l:'Cemetery' comes from this root: a sleeping place.
+p:He doesn't say 'don't grieve'. He says don't grieve without hope.
+4.15|ζαω|We who are alive
+=we who are alive, who are left~Including himself.
+q:It sounds as if he expected to live to see it. In later letters he thinks he may die first. People who trust him have to deal with that honestly.
+4.17|αρπαζω|Caught up
+=caught up~Snatched.
+l:In Latin it's rapiemur, and that is where 'rapture' comes from.
+q:The idea of a secret rapture some years before the end was made popular in the 1800s. 'To meet' (ἀπάντησις) was used of going out to welcome a visitor and bring him in, which suggests a different direction of travel.
+5.21|δοκιμαζω|Test everything
+=test everything; hold on to what is good~Standard.
+p:Written about messages claimed to be from God. The Bible itself tells you to check.
+!4.11~Live quietly, mind your own affairs, work with your hands.~What would a quieter week look like?
+!5.11~Encourage one another and build each other up, 'as in fact you are doing'.~Whom could you tell that they're already doing well?
+!5.14~Different people need different things: some a nudge, some comfort, some holding up. All need patience.~Which does the person on your mind need?
+@2TH
+#who~debated~It says Paul. The likeness to 1 Thessalonians and a different picture of the end make some scholars doubt it.
+#when~debated~Soon after 1 Thessalonians if by Paul.
+#greek~Similar to 1 Thessalonians, and more formal.
+#read~Some people thought the end had already come and had stopped working.
+1.9|ολεθρος|Eternal destruction
+=away from the presence of the Lord~Separated from him.
+=coming from the presence of the Lord~The source of it.
+l:The preposition ἀπό allows either.
+2.2|επιστολη|A letter as though from us
+=a letter seeming to be from us~A forged one?
+q:So letters were being faked in Paul's name in the first century, or at least it was thought possible. That is why 3:17 points out his handwriting. For some it's reassuring, and for others it's exactly what a forger would write.
+2.7|κατεχω|The one who holds it back
+=he who now restrains it~A person.
+=what is restraining~A thing, in 2:6.
+q:The Roman Empire, the preaching of the gospel, an angel, Paul himself? Augustine said frankly that he didn't know. Nor does anyone else.
+3.10|εργαζομαι|If anyone will not work
+=is not willing to work~The will is what matters.
+p:'Not willing', not 'not able'. It's wrong to quote this against people who are ill, disabled or can't find a job.
+!3.13~'Do not grow weary in doing what is good.'~What would help you to keep going: rest, company or thanks?
+@1TI
+#who~debated~It says Paul. Most critical scholars think that a later follower wrote 1-2 Timothy and Titus, because of the vocabulary, the church offices, and the trouble of fitting them into Paul's life. Others defend Paul, perhaps with a secretary given a free hand.
+#when~debated~About AD 62-65 if by Paul, or 80-110 if not.
+#greek~Not hard, but many of the words occur nowhere else in the New Testament.
+#read~How to run a church well, and whom to trust with it.
+1.10|ανδραποδιστης|Slave traders
+=slave traders~People who kidnap and sell others.
+=menstealers~The KJV.
+p:The trade is on the same list as murder. Abolitionists quoted it, and rightly.
+q:Two words before it is ἀρσενοκοίτης, on which see 1 Corinthians 6:9.
+2.6|αντιλυτρον|A ransom for all
+=ransom~Mark 10:45 has 'for many'. Here it's 'for all'.
+2.12|αυθεντεω|To have authority over a man
+=to have authority~A neutral sense.
+=to domineer, to seize control~A negative sense.
+l:A rare word, found nowhere else in the New Testament. If he'd wanted the ordinary word he had one, ἐξουσιάζω.
+p:Churches disagree in good conscience about women teaching. Set this beside Phoebe, Junia, Priscilla and Philip's daughters, and tell people that there's a real debate.
+q:Is it a rule for all time, or for one town with a problem? The unusual verb suggests a particular trouble; the appeal to Adam and Eve suggests something wider. The author's identity also matters to some readers.
+2.15|τεκνογονια|Saved through childbearing
+=saved through childbearing~The plain words, and very odd.
+=kept safe through childbirth~A promise? But many weren't.
+=saved through the Childbirth~The birth of Christ.
+q:No explanation satisfies everyone. Women who can't have children, or have lost them, shouldn't have to carry the weight of this verse.
+3.2|γυνη|Husband of one wife
+=the husband of one wife~Literal: 'a one-woman man'.
+=faithful to his wife~The sense, perhaps.
+q:Does it rule out polygamy, remarriage or unfaithfulness? The phrase doesn't say.
+3.11|γυνη|Wives, or women deacons?
+=their wives~'Their' isn't in the Greek.
+=the women~Women deacons, like Phoebe.
+3.16|ος|God, or 'he who', was revealed in the flesh
+=he who was manifested in the flesh~The oldest manuscripts: ΟΣ.
+=God was manifest in the flesh~The KJV and later copies: ΘΣ, the abbreviation for God.
+l:Two small strokes turn one into the other.
+q:In one famous manuscript, Codex Alexandrinus, scholars used microscopes to argue about whether the strokes were original. The belief doesn't depend on this verse, but it's a real change.
+4.10|μαλιστα|Saviour of all, especially believers
+=especially~The usual sense.
+=that is~Suggested by some: 'all people, that is, those who believe'.
+5.23|οινος|A little wine
+=a little wine for your stomach~Water was often unsafe.
+p:Medical advice to one man. If alcohol has hold of you, it isn't for you.
+6.10|ριζα|The love of money
+=a root of all kinds of evils~Closer to the Greek.
+=the root of all evil~The KJV.
+p:It's the love of money, not money. And 'a root': not the only one.
+!4.8~Exercise is worth something. He says so.~How are you looking after your body, kindly?
+!5.8~Look after your own household. Good works elsewhere don't replace it.~Is anyone at home getting what's left of you?
+!6.6~We brought nothing in, and will take nothing out.~What is enough?
+@2TI
+#who~debated~As for 1 Timothy. This is the most personal of the three, and some who doubt the others think it contains real notes from Paul.
+#when~debated~About AD 64-67 if by Paul.
+#greek~Moderate, with rare words.
+#read~A last letter from death row to a younger friend.
+1.7|δειλια|A spirit of fear
+=timidity, cowardice~Not ordinary fear, φόβος.
+l:σωφρονισμός, the last word, is good sense or self-control. 'A sound mind' is the KJV's phrase.
+p:Not to be used against people with anxiety or mental illness. It's about losing the nerve to speak.
+2.15|ορθοτομεω|Rightly dividing
+=rightly handling~The sense.
+=rightly dividing~The KJV. Literally 'cutting straight', like a road.
+3.16|θεοπνευστος|God-breathed
+=breathed out by God~The parts of the word.
+=inspired by God~From the Latin.
+=every God-breathed scripture is also useful~Moves the 'is'.
+l:There's no verb in the Greek, so 'is' can go in more than one place.
+q:The word is very rare, and first turns up about here. 'Scripture' at that point meant mainly the Old Testament. The verse says that it's useful for teaching and training. It doesn't use the word 'inerrant', which came later. Christians differ on what being inspired implies.
+4.7|αγων|I have fought the good fight
+=I have run the race, I have finished~'Fight' may be athletic, a contest.
+l:Three perfect verbs in a row: done, and it stands.
+4.13|φαιλονης|Bring the cloak
+=cloak~A heavy winter coat.
+p:'And the books, above all the parchments.' He's about to die, and he's cold, and he wants something to read.
+4.21|κλαυδια|Four names at the end
+=Eubulus, Pudens, Linus and Claudia~Otherwise unknown.
+q:Early tradition makes this Linus the first bishop of Rome after Peter. It can't be checked.
+!1.5~Faith and character came through a grandmother and a mother, both named.~Who shaped you, and do they know?
+!2.23~Stay out of stupid arguments.~Which one could you leave tonight?
+!4.9~'Do your best to come soon.' He says that he's lonely.~Who might be too proud to tell you that?
+@TIT
+#who~debated~As for 1 Timothy.
+#when~debated~As for 1 Timothy.
+#greek~Short, and moderate.
+#read~Setting up churches in Crete. Good belief ought to show in decent behaviour.
+1.12|ψευστης|Cretans are always liars
+=liars~A line from a Cretan poet, probably Epimenides.
+l:If a Cretan says that all Cretans lie, is he lying? Logicians have enjoyed this since ancient times.
+p:It's a rude remark about a whole people, and calling it 'true' (1:13) is uncomfortable. We needn't imitate it.
+2.13|σωτηρ|Our great God and Saviour
+=our great God and Saviour, Jesus Christ~One person, by a rule of grammar.
+=the great God, and our Saviour Jesus Christ~Two persons.
+l:One article covers two singular nouns joined by καί. This pattern is known as Granville Sharp's rule. See 2 Peter 1:1.
+q:If it's read as one person, this is among the few verses that call Jesus 'God' outright.
+3.5|παλιγγενεσια|The washing of rebirth
+=rebirth, regeneration~πάλιν, again, + γένεσις.
+p:Baptism, or what baptism stands for? Churches answer differently.
+!2.7~Teach by being an example first.~What do people learn from watching you?
+!3.2~Speak evil of no one, and be gentle to everyone.~Could you go a day without running anyone down?
+@PHM
+#who~firm~Paul.
+#when~debated~About AD 60-62, or the mid-50s.
+#greek~One page. You can read the whole letter in an evening.
+#read~Paul sends Onesimus back to his master, with a letter that makes it very hard to treat him as a slave.
+1.10|ονησιμος|Onesimus
+=Onesimus~The name means 'useful', a common name for a slave.
+l:Paul puns on it in verse 11: once useless, now useful.
+1.16|δουλος|No longer as a slave
+=no longer as a slave but more than a slave, a beloved brother~Standard.
+q:Does he ask for freedom? Not in so many words. Verse 21, 'you will do even more than I say', leans that way. Many wish that he had said it outright. In the American South this letter was used to justify returning people who had escaped.
+1.18|οφειλω|If he owes you anything
+=charge it to me~Paul offers to pay.
+p:'I won't mention that you owe me your life.' He just did.
+!1.7~He starts by telling him what he's done well.~Before a hard request, can you say something true and good?
+!1.17~'Welcome him as you would welcome me.'~Whom could you stand beside like that?
+?Was Onesimus a runaway?~debated~That's the traditional view, but the letter doesn't say so. He may have come to Paul to ask him to mediate in a dispute, or been sent. Around AD 110 a bishop of Ephesus was called Onesimus. Whether it's the same man, nobody knows.~1.15
+@HEB
+#who~doubtful~Unknown. The KJV heading says Paul, but the letter doesn't, and few now think so. Barnabas, Apollos and Priscilla have all been suggested. Origen said that only God knows.
+#when~debated~About AD 60-95.
+#greek~The most polished Greek in the New Testament. Leave it until last.
+#read~A sermon for tired people: don't give up. Christ as priest and sacrifice.
+1.1|πολυμερως|A sentence full of p's
+=at many times and in many ways~Standard.
+l:Five words beginning with π in the first line. It was written for the ear.
+1.3|χαρακτηρ|The exact imprint
+=exact imprint~The mark a stamp or die leaves.
+l:It's our word 'character'.
+2.7|βραχυς|Lower than the angels
+=a little lower~In rank.
+=for a little while lower~In time.
+l:Hebrews needs the second sense to apply the psalm to Jesus.
+2.9|χαρις|By the grace of God
+=by the grace of God~χάριτι, in nearly all manuscripts.
+=apart from God~χωρίς, in a few, and known to Origen.
+q:A few scholars think 'apart from God' is original: it's harder, and echoes 'why have you forsaken me'. The SBL edition prints it. Most keep 'grace'.
+2.10|αρχηγος|Pioneer of salvation
+=pioneer~One who goes first.
+=author, founder~One who begins it.
+=captain~The KJV.
+2.18|πειραζω|He himself was tested
+=because he himself suffered when he was tempted~Standard.
+p:Help from somebody who has been there.
+4.12|τομωτερος|Sharper than any two-edged sword
+=sharper~It cuts both ways, the speaker included.
+l:ζῶν, 'living', comes first for emphasis.
+4.15|συμπαθεω|A sympathetic priest
+=sympathise~To suffer with.
+l:It's our word 'sympathy'.
+5.8|μανθανω|He learned obedience
+=he learned obedience through what he suffered~Standard.
+l:ἔμαθεν... ἔπαθεν, 'learned... suffered', rhyme. It was a Greek proverb.
+q:How does a Son learn? The writer lets Jesus be truly human, tears and all (5:7).
+6.4|αδυνατος|Impossible to restore
+=it is impossible~The word is strong.
+p:This has frightened many. It's about people who turn away with full knowledge, and the writer is 'confident of better things' about his readers (6:9). If you long to come back, this passage isn't about you.
+q:Can someone lose their salvation? Whole traditions divide over this and 10:26. Neither side finds it easy.
+7.3|απατωρ|Without father or mother
+=without father, without mother, without genealogy~Genesis doesn't mention any.
+q:The argument is built on what the text doesn't say. Jewish teachers used the same method. To us it may feel strange.
+9.4|θυμιατηριον|The golden altar of incense
+=altar of incense~Then it seems to be in the wrong room.
+=censer~The KJV. A pan carried in.
+q:In Exodus the incense altar stands outside the inner room. Is it a slip, or did he mean that it 'belonged' to the inner room? It's debated.
+9.16|διαθηκη|Covenant, or will?
+=covenant~An agreement.
+=will~A last testament, which needs a death.
+l:The word means both, and the writer moves from one to the other. It's why we say Old and New 'Testament'.
+10.25|επισυναγωγη|Not neglecting to meet
+=meeting together~Literally 'synagogue-ing' together.
+p:For the lonely this is a door, not a stick.
+11.1|υποστασις|Faith is...
+=the assurance of things hoped for~An inner feeling.
+=the substance~The KJV: something real.
+=the title deed~Found in papyri for property documents.
+l:Literally 'what stands under'.
+p:Look at who's on the list: a prostitute, a drunk, a man who tricked his father. And 11:13 says that they died without getting what they'd been promised.
+11.35|τυμπανιζω|Others were tortured
+=tortured~Beaten to death, perhaps stretched on a drum.
+p:The chapter turns in the middle of this verse. Faith won battles; faith also lost everything. Preach both halves.
+12.1|νεφος|A cloud of witnesses
+=witnesses~People who testify. Spectators too?
+l:The picture is a stadium, but μάρτυς is one who gives evidence, not one who watches.
+12.2|αντι|For the joy set before him
+=for the joy~In order to gain it.
+=instead of the joy~ἀντί's common meaning: he gave it up.
+13.2|φιλοξενια|Entertaining angels
+=hospitality~Literally 'love of strangers'.
+l:Its opposite is xenophobia.
+!3.13~Encourage one another 'while it is called today'.~Whom could you encourage before tonight?
+!10.24~Think about how to stir one another up to good. It takes some thought.~Who brings out the best in you?
+!12.1~Put down what weighs you down, even if it isn't bad.~What are you carrying that you don't need?
+!12.15~Bitterness is like a root: out of sight, and spreading.~What needs pulling up while it's still small?
+!13.3~Remember people in prison as if you were there with them.~Whose situation could you imagine from the inside?
+?Is Hebrews a letter?~debated~It ends like one, with greetings, but has no opening, sender or address. It calls itself 'a word of exhortation' (13:22), a phrase used for a sermon in Acts 13:15. 'Those from Italy' (13:24) may be in Italy, or away from it.~13.22,13.24
+@JAS
+#who~debated~It says James, usually taken as the brother of Jesus. The polished Greek makes some doubt it; others point out that Galilee knew plenty of Greek.
+#when~debated~Anywhere from the late 40s to the 90s.
+#greek~Good, clear Greek with vivid pictures.
+#read~Practical wisdom, close to the Sermon on the Mount. Short on theory.
+1.2|πειρασμος|Trials, or temptations?
+=trials~Here, from outside.
+=temptations~In 1:13-14, from inside.
+l:The same word family. The meaning changes part of the way through the chapter.
+1.8|διψυχος|Double-minded
+=double-minded~Literally 'two-souled'. The word may be James's own invention.
+p:This isn't about honest doubt so much as wanting two opposite things at once.
+1.17|παραλλαγη|No shifting shadow
+=no variation or shadow due to change~Words from astronomy.
+l:The first half of the verse happens to scan as a line of Greek poetry.
+1.27|θρησκεια|Pure religion
+=religion~Outward practice.
+p:Orphans and widows. He gives his definition in one sentence, and it can be checked.
+2.14|πιστις|Can faith save him?
+=can that faith save him?~The kind that does nothing.
+=can faith save him?~The KJV.
+l:The article ἡ πίστις probably points back: 'that' faith.
+2.24|δικαιοω|Not by faith alone
+=justified by works and not by faith alone~Standard.
+q:Paul says 'by faith apart from works' (Romans 3:28). Luther called James 'an epistle of straw'. Many now say they use the same words for different problems. The tension on the page is real, and the church kept both.
+3.6|γεεννα|The tongue is a fire
+=the whole course of life~Literally 'the wheel of birth', an odd phrase.
+p:The next bit is about blessing God and cursing people with the same mouth. Before you press send.
+4.5|πνευμα|A scripture nobody can find
+=the spirit he made to dwell in us longs jealously~God's longing.
+=the spirit in us tends to envy~Ours.
+q:He quotes 'the scripture', but no such verse exists in our Old Testament. It may come from a lost book.
+5.12|ομνυω|Do not swear
+=do not swear~Oaths, not bad language.
+l:Almost word for word Matthew 5:34-37. James never says that he's quoting Jesus.
+5.14|αλειφω|Anoint with oil
+=anoint~Oil was also medicine.
+p:Prayer and medicine together. If someone isn't healed, this verse must not be used to say that they lacked faith.
+5.16|εξομολογεω|Confess to one another
+=confess your sins to one another~Mutual.
+p:'One another', not only to the clergy. Choose someone safe.
+!1.19~Quick to listen, slow to speak, slow to anger.~Which of the three needs your attention?
+!2.3~He notices who gets the good seat.~Whom do you treat differently because of how they look?
+!2.16~'Keep warm and eat well' is no use without a coat and a meal.~Where have you offered words when something else was needed?
+!3.18~Peace is sown, so it takes a season.~What small seed could you plant?
+!4.14~Life is a mist. He says it to people with five-year plans.~What would you do first if you believed that?
+@1PE
+#who~debated~It says Peter, writing 'through Silvanus' (5:12). The good Greek and the setting make many think of a follower in Rome. A capable secretary could also explain it.
+#when~debated~About AD 62-64 if by Peter, or 70-95.
+#greek~Good and rather dense.
+#read~How to live well as people who don't quite belong.
+1.1|παρεπιδημος|Exiles
+=exiles, temporary residents~People without full rights.
+p:Is it a picture, or their actual legal status? Perhaps both.
+1.18|πατροπαραδοτος|Empty ways handed down
+=inherited from your forefathers~Tradition isn't always good.
+2.2|λογικος|Pure spiritual milk
+=spiritual~Usual.
+=of the word~The KJV, hearing λόγος in it.
+l:The same adjective as in Romans 12:1.
+2.9|ιερατευμα|A royal priesthood
+=a royal priesthood~From Exodus 19:6.
+p:All of them, slaves and women included. This is where 'the priesthood of all believers' comes from.
+2.18|οικετης|Household slaves
+=servants~Softer.
+=household slaves~What the word means.
+q:He tells people to endure unjust treatment from masters they had no way of leaving. It isn't a rule for people who can leave. Nobody should be told by this verse to stay with somebody who hurts them.
+3.7|σκευος|The weaker vessel
+=the weaker vessel~Probably physical or social weakness.
+p:The point of the sentence is 'show them honour, as fellow heirs'. If a husband doesn't, his prayers are blocked.
+3.15|απολογια|Be ready to give a reason
+=a defence~The root of 'apologetics'.
+p:Nearly always quoted without its ending: 'yet do it with gentleness and respect.'
+3.19|φυλακη|The spirits in prison
+=he preached to the spirits in prison~When, to whom, and what?
+q:The dead of Noah's time? Fallen angels? Did he offer a second chance, or announce a victory? Luther said he didn't know for certain what Peter meant.
+4.8|καλυπτω|Love covers a multitude of sins
+=covers~Forgives, and doesn't broadcast.
+p:It's about not keeping score. It has never meant hiding abuse. That has to be brought into the open.
+5.7|επιρριπτω|Casting your anxiety
+=casting~Throwing it, as one throws a cloak over an animal.
+l:Two words for care in one verse: μέριμνα, your anxiety, and μέλει, he cares.
+5.13|βαβυλων|She who is in Babylon
+=Babylon~Almost certainly Rome, in code.
+q:The code name fits best after Rome destroyed the temple in AD 70, as Babylon had destroyed the first. That is one argument for a later date.
+!2.17~Honour everyone. It's a very short command.~Whom do you find it hardest to honour?
+!3.9~Don't pay back an insult with an insult.~What could you say instead, or not say?
+!4.10~Whatever gift you have was given to you to use for others.~What comes easily to you that's hard for someone else?
+@2PE
+#who~doubtful~It says Peter. Most scholars, including some conservative ones, doubt it, because of its style, its use of Jude and its late acceptance. It was one of the last books to be widely received.
+#when~debated~About AD 65-68 if by Peter; many say 80-120 or later.
+#greek~Grand and difficult.
+#read~A warning about false teachers and an answer to people who say 'where is this coming of his?'
+1.1|σωτηρ|Our God and Saviour
+=our God and Saviour, Jesus Christ~One person.
+l:The same grammar as Titus 2:13. Compare 1:11, 'our Lord and Saviour', where nobody doubts that it's one.
+1.4|φυσις|Partakers of the divine nature
+=share in the divine nature~Bold words.
+p:In the Orthodox churches this is a key verse for what salvation is: becoming like God by grace.
+1.20|επιλυσις|Of one's own interpretation
+=no prophecy comes from the prophet's own interpretation~About where it came from.
+=no prophecy is a matter of private interpretation~About how it's read.
+3.8|χιλιοι|A thousand years as one day
+=like a thousand years~From Psalm 90:4.
+p:It's a comparison ('like'), not a code for doing sums.
+q:The delay was a real problem already. Somebody was asking the question, and the letter reports it honestly.
+3.10|ευρισκω|Burned up, or found?
+=will be burned up~The KJV and later copies.
+=will be exposed, found~The oldest manuscripts: εὑρεθήσεται.
+q:Is the world destroyed, or laid bare and purified? How people treat the earth has sometimes hung on it.
+3.16|δυσνοητος|Hard to understand
+=some things in them are hard to understand~About Paul's letters!
+p:If you have been struggling with Romans, the Bible agrees with you.
+!1.5~Character is built in steps, one quality helping the next.~What is your next step, not your last?
+?Did 2 Peter copy Jude?~debated~2 Peter 2 and Jude are very alike, in the same order. Most think that 2 Peter used the shorter Jude and left out its references to books outside the Bible. Some think it was the other way round, or that both used something earlier.~2.1,2.17
+@1JN
+#who~debated~Anonymous. The style is so like John's Gospel that most think it's the same writer or the same circle.
+#when~debated~About AD 90-110.
+#greek~The easiest in the New Testament. Start here.
+#read~Goes round in circles, on purpose: light, love, truth, and back again.
+1.1|ψηλαφαω|Touched with our hands
+=touched, handled~The word Luke uses for feeling a body in Luke 24:39.
+p:It opens with the senses: heard, seen, looked at, touched.
+1.9|ομολογεω|If we confess
+=confess~Literally 'say the same thing'. Agree about it.
+2.2|ιλασμος|Propitiation, or atoning sacrifice?
+=propitiation~Turning away anger.
+=expiation~Taking away sin.
+=atoning sacrifice~Tries not to choose.
+p:'Not for ours only but for the whole world.'
+2.18|αντιχριστος|Antichrists
+=antichrist~Against Christ, or in place of Christ.
+q:The word is found only in 1 and 2 John, never in Revelation. Here there are 'many', and they've already come. They are former members, not a world ruler.
+3.9|αμαρτανω|Cannot sin?
+=does not sin~Plain, and it contradicts 1:8.
+=does not go on sinning~Pressing the present tense.
+l:The present tense may be ongoing, but that's a lot of weight to place on it.
+q:In 1:8 he says that anyone who claims to be without sin is a liar. Many ways of joining the two have been offered. Perhaps he's happy to state each strongly and let them pull.
+4.8|αγαπη|God is love
+=God is love~Standard.
+l:ὁ θεός has the article and ἀγάπη hasn't, so it can't be turned round into 'love is God'.
+4.18|φοβος|Perfect love casts out fear
+=fear~Of punishment, he explains.
+p:Not a rebuke to fearful people. It's what being loved does, over time.
+4.19|αγαπαω|We love
+=we love because he first loved us~The oldest manuscripts have no object.
+=we love him, because he first loved us~The KJV.
+5.7|πνευμα|The three witnesses in heaven
+=the Spirit, the water and the blood~In 5:8, in every early Greek copy.
+=the Father, the Word and the Holy Ghost~In the KJV, from the Latin.
+q:The clearest statement of the Trinity in the KJV is a late addition. No Greek manuscript has it in its text before the later Middle Ages. Erasmus left it out, was attacked for it, and then put it in. The belief is older than the addition and doesn't rest on it, but the addition is a fact and people ought to be told.
+5.16|θανατος|A sin that leads to death
+=sin that leads to death~He doesn't say what it is.
+q:The first readers may have known. We don't.
+!3.18~Love with actions and truth, not just with words.~What would it look like by Friday?
+!4.20~You can't love someone unseen while hating the person in front of you.~Who is the person in front of you?
+@2JN
+#who~debated~'The elder'. Probably the writer of 1 John.
+#when~debated~About AD 90-110.
+#greek~Thirteen verses, easy.
+#read~A short warning about travelling teachers.
+1.1|κυρια|The elect lady
+=the chosen lady~A woman.
+=a church~A sister congregation, with its 'children'.
+q:Is she a person or a picture? 'You' changes from singular to plural in the middle, which suggests a church. Some take Kyria as her name.
+1.10|οικια|Do not take him into your house
+=house~Quite possibly where the church met.
+p:It's about giving a false teacher a platform and support. It isn't an excuse to shut the door on your relatives.
+!1.12~Some things are better said face to face than written.~What message should be a visit?
+@3JN
+#who~debated~'The elder', as in 2 John.
+#when~debated~About AD 90-110.
+#greek~The shortest book in the New Testament, counted in Greek words.
+#read~A quarrel over hospitality, with names.
+1.2|ευοδοω|May all go well with you
+=I pray that all may go well with you~A usual greeting in letters of the day.
+p:It's a polite wish to one man, and not a promise that believers will be rich and healthy.
+1.9|φιλοπρωτευω|Diotrephes, who likes to be first
+=who loves to put himself first~One word in Greek.
+p:Every group knows him. Only this and his behaviour are recorded.
+!1.11~Imitate what is good.~Whose good example is close enough to copy?
+@JUD
+#who~debated~Jude, 'brother of James', and so perhaps of Jesus.
+#when~debated~Anywhere from the 50s to about 100.
+#greek~Rich vocabulary and fond of threes.
+#read~Short and fierce, about people who take advantage of grace.
+1.5|κυριος|Who led them out of Egypt?
+=the Lord~Many manuscripts.
+=Jesus~Several of the oldest, and now the main editions.
+q:'Jesus saved a people out of Egypt' is a startling thing to say, which is one reason to think that a scribe didn't make it up.
+1.9|μιχαηλ|Michael and the body of Moses
+=disputing about the body of Moses~Not in the Old Testament.
+q:Early writers say it's from a book called the Assumption of Moses, mostly lost.
+1.14|ενωχ|Enoch prophesied
+=Enoch, the seventh from Adam~A quotation from 1 Enoch 1:9.
+q:Jude quotes, as prophecy, a book that most churches don't include in the Bible. The Ethiopian church does. The edges of the canon were softer than we often think.
+1.22|διακρινω|Those who doubt
+=have mercy on those who doubt~The oldest text.
+=have compassion, making a difference~The KJV.
+p:In the middle of an angry letter: be merciful to doubters.
+q:That one is for you, if you're reading this with questions.
+!1.22~Be gentle with people who aren't sure.~How do you react when somebody says 'I don't know any more'?
+@REV
+#who~debated~John, a prophet, on Patmos. He doesn't call himself an apostle. The Greek is so different from the Gospel that Dionysius of Alexandria, in the third century, already argued for another John.
+#when~debated~Usually about AD 95, under Domitian. Some say the late 60s, near the time of Nero.
+#greek~Simple vocabulary and strange grammar. Easy to read, and full of 'mistakes'.
+#read~A letter, a prophecy and an apocalypse in one. It was written to seven real churches to help them hold on.
+1.1|αποκαλυψις|Apocalypse
+=revelation~An unveiling.
+=apocalypse~The same word. It came to mean disaster because of this book.
+l:Singular. It isn't 'Revelations'.
+1.1|ταχος|What must soon take place
+=soon~The natural sense.
+=quickly, once it begins~Proposed to ease the delay.
+q:Two thousand years isn't 'soon'. Readers answer in different ways: it was mainly about Rome and did happen; it describes every age; it's still to come; or he was mistaken about the timing.
+1.4|ων|Grammar broken on purpose?
+=from him who is and who was and who is to come~Standard.
+l:After ἀπό you'd expect a genitive, and he writes a nominative. He may be treating God's name from Exodus 3:14 as something that can't be declined. Watch for more of these.
+1.10|κυριακος|The Lord's day
+=the Lord's day~Probably Sunday, the earliest use of the name.
+=the Day of the Lord~The great day itself. Less likely.
+2.9|συναγωγη|A synagogue of Satan
+=a synagogue of Satan~Hard words in a local quarrel.
+p:John himself was Jewish. He's saying these opponents 'are not' true Jews. The phrase has been used to encourage hatred of Jews, and that needs saying whenever it's read.
+2.17|ψηφος|A white stone
+=a white stone~A vote for acquittal? An entry ticket? A charm?
+q:There are about a dozen theories. We've lost the key.
+3.16|χλιαρος|Lukewarm
+=neither cold nor hot~Both of these are good here.
+p:Hot springs at nearby Hierapolis and cold water at Colossae were useful; Laodicea's supply arrived tepid. So he isn't wishing that they were cold towards God. Some have questioned the details, but the picture of usefulness fits.
+3.20|θυρα|Behold, I stand at the door
+=I stand at the door and knock~Standard.
+p:Often used to invite unbelievers. It's written to a church that has left him outside.
+4.6|ζωον|Four living creatures
+=living creatures~What the word means.
+=beasts~The KJV, which uses the same English word for the monster in chapter 13, a different word in Greek.
+5.6|αρνιον|A Lamb
+=a lamb standing, as though slain~Standard.
+p:He is told to look for a lion, and when he turns round he sees a lamb. The book turns on that.
+6.2|νικαω|The rider on the white horse
+=conquering, and to conquer~Who is he?
+q:Christ, the antichrist, or simply war? Because it is white some say Christ. The company he keeps suggests otherwise.
+7.4|σφραγιζω|The 144,000
+=sealed~Marked as belonging to God.
+p:He hears the number, 12 × 12 × 1,000, and then he looks and sees a crowd nobody could count (7:9). As with the lion and the lamb, they may be the same thing.
+9.11|απολλυων|Apollyon
+=Destroyer~The meaning.
+l:It's close to 'Apollo', a god that emperors were fond of. Perhaps a sly dig.
+11.8|πνευματικως|The great city
+=figuratively called Sodom and Egypt~He says that it's symbolic.
+l:The adverb means 'spiritually'. It's one of the places where the book tells you how to read it.
+12.1|γυνη|A woman clothed with the sun
+=a woman~Israel, the church, Mary, or more than one of these?
+p:The child is snatched away and the dragon loses. It's the Christmas story as seen from above.
+12.7|πολεμος|War in heaven
+=war~Michael and his angels.
+q:Popular stories of Satan's fall before creation lean on this, but here it's linked with the victory of Christ (12:10-11).
+13.1|θηριον|The beast from the sea
+=beast~A wild animal.
+q:Most scholars see the Roman Empire and its cult of the emperor. Others look for a future figure. For two thousand years people have identified it with their own enemies, which should make us careful.
+13.18|εξακοσιοι|666
+=666~In most manuscripts.
+=616~In a few, one of them very old.
+l:Letters were also numbers. 'Nero Caesar', written in Hebrew letters, adds up to 666, and a Latin spelling of it to 616.
+q:That both numbers fit Nero is the strongest reason for thinking he's meant. John says that it can be worked out by the people he's writing to.
+14.11|αιων|Forever and ever
+=for ever and ever~'To ages of ages'.
+q:The image comes from Isaiah 34:10, about Edom, whose smoke isn't still rising. How literally to take it is an open question among Christians.
+16.16|αρμαγεδων|Armageddon
+=Harmagedon~'Mountain of Megiddo' in Hebrew.
+q:Megiddo is in a plain and has no mountain. It may be a symbol made out of a famous battlefield. The text doesn't describe any battle there.
+17.9|ορος|Seven hills
+=seven mountains~Rome was famous for its seven hills.
+18.13|σωμα|Bodies and human souls
+=slaves, that is, human lives~The end of a long shopping list.
+l:σώματα, 'bodies', was the trade word for slaves.
+p:He puts it last, after the cattle and carriages, and then he says what they really are: human souls.
+19.13|αιμα|A robe dipped in blood
+=dipped in blood~Whose?
+p:He's wearing it before the battle begins. Many think that it's his own.
+20.4|χιλιοι|The thousand years
+=a thousand years~Mentioned only in this chapter.
+q:Will Christ return before it (premillennial), after it (postmillennial), or is it a picture of the present (amillennial)? Good people hold each view. A passage of six verses has divided a lot of churches.
+21.1|θαλασσα|No more sea
+=the sea was no more~The sea stands for chaos, and is where the beast came from.
+p:Not a word against beaches.
+21.3|σκηνη|God's dwelling is with people
+=dwelling~σκηνή, tent, as in John 1:14.
+p:At the end nobody goes up to heaven. The city comes down.
+22.2|θεραπεια|For the healing of the nations
+=healing~The root of 'therapy'.
+p:After all the judgements, the nations are still there, being healed.
+22.14|πλυνω|Wash their robes, or do his commandments?
+=who wash their robes~The oldest manuscripts.
+=that do his commandments~The KJV and later copies.
+l:πλύνοντες τὰς στολάς and ποιοῦντες τὰς ἐντολάς sound a lot alike.
+22.18|επιτιθημι|Do not add to this book
+=this book~The book of Revelation. The whole Bible hadn't yet been put together.
+!2.4~You can be busy and right and have lost the love you began with.~What did you love at first about the thing you now just do?
+!3.2~'Strengthen what remains.' Start from what's still alive.~What's left that you can work with?
+!3.17~They thought that they needed nothing.~What are you too comfortable to notice?
+!21.4~A hope in which tears are wiped away one face at a time.~Whose tears could you notice this week?
+!21.5~'I am making all things new,' not 'all new things'.~What would you repair instead of replacing?
+?Which emperor?~debated~Irenaeus says that the vision was seen near the end of Domitian's reign, about AD 95, and most accept it. Others argue for the years after Nero, from the number 666, the list of kings in 17:10 and a temple that seems to be standing in 11:1. How widely Domitian persecuted Christians is doubtful; the evidence is thinner than people often say.~1.9,11.1,17.10
+?Did Revelation nearly miss the Bible?~firm~It was used early in the West and doubted for centuries in the East. The Eastern Orthodox churches accept it but don't read it in their regular services. Luther was cool about it as well.~22.18
