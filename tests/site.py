@@ -13,6 +13,12 @@ with sync_playwright() as p:
     g.goto(U);g.wait_for_selector('.v');assert g.title()=='Koine'
     for sel in('link[rel=apple-touch-icon]','link[rel=manifest]'):
         r=c.request.get(U+g.get_attribute(sel,'href'));assert r.ok,sel
+    # every icon has to be the same picture: compare each one, shrunk to 16 by 16, with the large original
+    small='''async u=>{const i=new Image();i.src=u;await i.decode();const c=document.createElement('canvas');c.width=c.height=16;const x=c.getContext('2d');x.imageSmoothingQuality='high';x.drawImage(i,0,0,16,16);return[...x.getImageData(0,0,16,16).data]}'''
+    import base64;pic=lambda f:g.evaluate(small,'data:image/png;base64,'+base64.b64encode(open(f,'rb').read()).decode())
+    want=pic(ROOT+'/icons/icon-1024.png')
+    for f in(g.get_attribute('link[rel=apple-touch-icon]','href'),'icon-192.png','icon-512.png'):
+        d=sum(abs(x-y) for x,y in zip(pic(ROOT+'/site/'+f),want))/len(want);assert d<12,(f,'is a different icon',d)
     g.evaluate('navigator.serviceWorker.ready.then(()=>1)');g.wait_for_function('navigator.serviceWorker.controller')
     g.goto(U+'#john-1');g.click('.vn[data-r="JHN.1.5"]');g.fill('#my','kept');g.wait_for_timeout(900)
     sv.shutdown();sv.server_close()
